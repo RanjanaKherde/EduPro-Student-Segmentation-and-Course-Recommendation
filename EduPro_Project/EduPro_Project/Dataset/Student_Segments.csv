@@ -1,0 +1,3001 @@
+UserID,Age,Gender,TotalCourses,TotalSpent,AverageSpent,FreeCourses,PaidCourses,Cluster,Segment
+U00001,15,Male,1,394.26,394.26,0,1,3,Premium Learners
+U00002,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00003,33,Female,11,613.98,55.81636363636364,8,3,0,Active Learners
+U00004,23,Female,13,982.05,75.54230769230769,8,5,0,Active Learners
+U00005,21,Male,2,346.71,173.355,1,1,3,Premium Learners
+U00006,21,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U00007,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00008,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00009,20,Female,1,276.37,276.37,0,1,3,Premium Learners
+U00010,34,Female,2,326.02,163.01,1,1,2,Mature Budget Learners
+U00011,15,Female,2,299.57,149.785,1,1,1,Young Budget Learners
+U00012,15,Female,2,327.99,163.995,1,1,1,Young Budget Learners
+U00013,33,Female,14,1432.33,102.3092857142857,9,5,0,Active Learners
+U00014,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00015,27,Female,14,2035.06,145.36142857142858,7,7,0,Active Learners
+U00016,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00017,24,Male,3,963.18,321.06,1,2,3,Premium Learners
+U00018,24,Female,16,1468.03,91.751875,10,6,0,Active Learners
+U00019,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00020,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00021,15,Male,2,177.34,88.67,1,1,1,Young Budget Learners
+U00022,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00023,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00024,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00025,34,Male,4,119.04,29.76,3,1,2,Mature Budget Learners
+U00026,19,Male,1,327.99,327.99,0,1,3,Premium Learners
+U00027,31,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00028,30,Female,12,1012.66,84.38833333333334,9,3,0,Active Learners
+U00029,30,Male,1,326.02,326.02,0,1,3,Premium Learners
+U00030,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00031,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00032,18,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00033,25,Male,1,276.37,276.37,0,1,3,Premium Learners
+U00034,32,Female,2,248.1,124.05,1,1,2,Mature Budget Learners
+U00035,32,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U00036,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00037,31,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00038,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00039,16,Female,1,346.71,346.71,0,1,3,Premium Learners
+U00040,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00041,19,Female,2,326.02,163.01,1,1,1,Young Budget Learners
+U00042,32,Male,1,89.59,89.59,0,1,2,Mature Budget Learners
+U00043,31,Male,1,327.99,327.99,0,1,3,Premium Learners
+U00044,19,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00045,23,Female,14,1209.79,86.41357142857143,9,5,0,Active Learners
+U00046,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00047,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00048,19,Male,13,356.89,27.45307692307692,11,2,0,Active Learners
+U00049,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00050,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00051,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00052,25,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U00053,34,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U00054,22,Female,1,490.9,490.9,0,1,3,Premium Learners
+U00055,31,Female,16,1448.25,90.515625,10,6,0,Active Learners
+U00056,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00057,18,Male,1,487.92,487.92,0,1,3,Premium Learners
+U00058,30,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U00059,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00060,26,Male,4,53.86,13.465,3,1,2,Mature Budget Learners
+U00061,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00062,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00063,34,Female,2,299.57,149.785,1,1,2,Mature Budget Learners
+U00064,33,Female,1,276.37,276.37,0,1,3,Premium Learners
+U00065,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00066,26,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00067,28,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U00068,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00069,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00070,25,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00071,30,Female,14,641.94,45.85285714285715,11,3,0,Active Learners
+U00072,17,Female,1,326.02,326.02,0,1,3,Premium Learners
+U00073,16,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U00074,19,Male,3,963.18,321.06,1,2,3,Premium Learners
+U00075,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00076,34,Male,4,472.28,118.07,3,1,2,Mature Budget Learners
+U00077,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00078,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00079,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00080,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00081,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00082,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00083,16,Male,15,1661.3,110.75333333333333,7,8,0,Active Learners
+U00084,20,Male,1,327.99,327.99,0,1,3,Premium Learners
+U00085,22,Female,13,1149.12,88.39384615384614,9,4,0,Active Learners
+U00086,27,Female,4,53.86,13.465,3,1,2,Mature Budget Learners
+U00087,19,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00088,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00089,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00090,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00091,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00092,31,Male,4,594.81,148.7025,2,2,2,Mature Budget Learners
+U00093,16,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00094,27,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00095,20,Male,1,248.1,248.1,0,1,3,Premium Learners
+U00096,34,Female,4,0.0,0.0,4,0,2,Mature Budget Learners
+U00097,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00098,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00099,29,Female,1,299.57,299.57,0,1,3,Premium Learners
+U00100,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00101,15,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U00102,32,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00103,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00104,19,Male,1,53.86,53.86,0,1,1,Young Budget Learners
+U00105,27,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00106,19,Male,2,57.32,28.66,1,1,1,Young Budget Learners
+U00107,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00108,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00109,15,Female,14,869.77,62.12642857142857,11,3,0,Active Learners
+U00110,26,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00111,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00112,34,Female,14,565.8,40.41428571428571,11,3,0,Active Learners
+U00113,19,Male,1,346.71,346.71,0,1,3,Premium Learners
+U00114,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00115,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00116,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00117,19,Female,13,1885.87,145.06692307692308,6,7,0,Active Learners
+U00118,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00119,28,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U00120,15,Male,2,415.51,207.755,1,1,3,Premium Learners
+U00121,27,Female,2,328.77,164.385,0,2,3,Premium Learners
+U00122,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00123,18,Female,2,356.89,178.445,0,2,3,Premium Learners
+U00124,19,Female,2,460.49,230.245,0,2,3,Premium Learners
+U00125,35,Female,2,326.02,163.01,1,1,2,Mature Budget Learners
+U00126,23,Female,14,1084.57,77.4692857142857,9,5,0,Active Learners
+U00127,34,Female,3,903.4300000000001,301.1433333333334,1,2,3,Premium Learners
+U00128,35,Female,13,1813.65,139.51153846153846,7,6,0,Active Learners
+U00129,19,Male,2,415.51,207.755,1,1,3,Premium Learners
+U00130,17,Male,1,248.1,248.1,0,1,3,Premium Learners
+U00131,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00132,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00133,21,Male,14,828.33,59.166428571428575,9,5,0,Active Learners
+U00134,26,Female,14,1438.21,102.72928571428572,7,7,0,Active Learners
+U00135,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00136,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00137,15,Female,2,460.29,230.145,0,2,3,Premium Learners
+U00138,26,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00139,16,Female,4,248.1,62.025,3,1,1,Young Budget Learners
+U00140,24,Female,2,53.86,26.93,1,1,1,Young Budget Learners
+U00141,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00142,17,Female,1,472.28,472.28,0,1,3,Premium Learners
+U00143,26,Male,2,177.34,88.67,1,1,2,Mature Budget Learners
+U00144,24,Female,13,953.67,73.35923076923076,10,3,0,Active Learners
+U00145,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00146,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00147,30,Male,12,1195.68,99.64,8,4,0,Active Learners
+U00148,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00149,17,Female,10,906.41,90.64099999999999,8,2,0,Active Learners
+U00150,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00151,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00152,19,Female,12,1368.9199999999998,114.07666666666665,7,5,0,Active Learners
+U00153,35,Male,2,37.89,18.945,1,1,2,Mature Budget Learners
+U00154,29,Male,1,248.1,248.1,0,1,3,Premium Learners
+U00155,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00156,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00157,32,Female,2,212.39,106.195,1,1,2,Mature Budget Learners
+U00158,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00159,16,Male,2,53.86,26.93,1,1,1,Young Budget Learners
+U00160,28,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00161,25,Female,11,605.6,55.054545454545455,9,2,0,Active Learners
+U00162,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00163,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00164,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00165,30,Male,4,419.82,104.955,1,3,2,Mature Budget Learners
+U00166,33,Male,15,248.88,16.592,13,2,0,Active Learners
+U00167,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00168,24,Female,1,326.02,326.02,0,1,3,Premium Learners
+U00169,24,Male,13,567.16,43.62769230769231,10,3,0,Active Learners
+U00170,34,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00171,24,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00172,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00173,31,Male,14,1094.82,78.20142857142856,11,3,0,Active Learners
+U00174,29,Male,1,212.39,212.39,0,1,3,Premium Learners
+U00175,32,Female,2,490.9,245.45,1,1,3,Premium Learners
+U00176,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00177,29,Female,14,1526.54,109.03857142857143,7,7,0,Active Learners
+U00178,20,Male,14,236.72000000000003,16.90857142857143,12,2,0,Active Learners
+U00179,34,Male,2,487.92,243.96,1,1,3,Premium Learners
+U00180,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00181,32,Female,1,299.57,299.57,0,1,3,Premium Learners
+U00182,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00183,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00184,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00185,27,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U00186,28,Female,2,326.02,163.01,1,1,3,Premium Learners
+U00187,18,Male,1,472.28,472.28,0,1,3,Premium Learners
+U00188,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00189,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00190,25,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00191,34,Male,12,2258.7,188.225,6,6,0,Active Learners
+U00192,17,Male,14,680.0699999999999,48.576428571428565,11,3,0,Active Learners
+U00193,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00194,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00195,15,Male,1,346.71,346.71,0,1,3,Premium Learners
+U00196,23,Female,1,394.26,394.26,0,1,3,Premium Learners
+U00197,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00198,30,Female,12,1242.3400000000001,103.52833333333335,8,4,0,Active Learners
+U00199,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00200,32,Male,4,269.71,67.4275,2,2,2,Mature Budget Learners
+U00201,16,Male,3,691.88,230.62666666666667,1,2,3,Premium Learners
+U00202,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00203,25,Female,2,326.02,163.01,1,1,3,Premium Learners
+U00204,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00205,32,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00206,19,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U00207,33,Male,2,177.34,88.67,1,1,2,Mature Budget Learners
+U00208,18,Female,15,507.62,33.84133333333333,11,4,0,Active Learners
+U00209,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00210,30,Male,2,37.89,18.945,1,1,2,Mature Budget Learners
+U00211,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00212,30,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00213,15,Male,2,299.57,149.785,1,1,1,Young Budget Learners
+U00214,24,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U00215,28,Male,1,326.02,326.02,0,1,3,Premium Learners
+U00216,23,Male,16,1405.87,87.866875,12,4,0,Active Learners
+U00217,28,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U00218,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00219,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00220,20,Male,15,300.34999999999997,20.02333333333333,13,2,0,Active Learners
+U00221,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00222,28,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U00223,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00224,15,Female,1,490.9,490.9,0,1,3,Premium Learners
+U00225,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00226,34,Female,1,346.71,346.71,0,1,3,Premium Learners
+U00227,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00228,18,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U00229,22,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00230,17,Female,2,119.04,59.52,1,1,1,Young Budget Learners
+U00231,16,Male,2,213.17,106.585,0,2,1,Young Budget Learners
+U00232,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00233,32,Male,1,119.04,119.04,0,1,2,Mature Budget Learners
+U00234,32,Male,2,326.02,163.01,1,1,2,Mature Budget Learners
+U00235,34,Male,3,472.28,157.42666666666665,2,1,2,Mature Budget Learners
+U00236,25,Female,1,394.26,394.26,0,1,3,Premium Learners
+U00237,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00238,24,Female,15,1872.92,124.86133333333333,8,7,0,Active Learners
+U00239,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00240,34,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00241,23,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00242,27,Male,2,266.93,133.465,0,2,2,Mature Budget Learners
+U00243,24,Female,1,177.34,177.34,0,1,3,Premium Learners
+U00244,28,Male,1,276.37,276.37,0,1,3,Premium Learners
+U00245,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00246,31,Male,1,472.28,472.28,0,1,3,Premium Learners
+U00247,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00248,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00249,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00250,21,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00251,28,Female,13,1310.57,100.81307692307692,7,6,0,Active Learners
+U00252,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00253,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00254,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00255,26,Female,1,394.26,394.26,0,1,3,Premium Learners
+U00256,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00257,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00258,19,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U00259,35,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00260,35,Male,15,2445.2,163.01333333333332,7,8,0,Active Learners
+U00261,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00262,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00263,15,Male,4,0.0,0.0,4,0,1,Young Budget Learners
+U00264,18,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00265,15,Male,14,2087.85,149.13214285714284,7,7,0,Active Learners
+U00266,25,Female,1,212.39,212.39,0,1,3,Premium Learners
+U00267,34,Male,4,906.53,226.6325,1,3,3,Premium Learners
+U00268,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00269,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00270,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00271,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00272,25,Male,13,1229.1999999999998,94.55384615384614,7,6,0,Active Learners
+U00273,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00274,32,Female,2,177.34,88.67,1,1,2,Mature Budget Learners
+U00275,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00276,22,Female,1,299.57,299.57,0,1,3,Premium Learners
+U00277,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00278,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00279,24,Male,3,295.02,98.33999999999999,1,2,1,Young Budget Learners
+U00280,15,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00281,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00282,19,Male,14,1034.17,73.86928571428572,9,5,0,Active Learners
+U00283,28,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00284,30,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00285,29,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U00286,24,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00287,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00288,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00289,17,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U00290,17,Female,3,57.32,19.106666666666666,2,1,1,Young Budget Learners
+U00291,16,Female,3,276.37,92.12333333333333,2,1,1,Young Budget Learners
+U00292,33,Male,12,965.62,80.46833333333333,8,4,0,Active Learners
+U00293,25,Female,13,1426.48,109.72923076923077,7,6,0,Active Learners
+U00294,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00295,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00296,31,Female,2,177.34,88.67,1,1,2,Mature Budget Learners
+U00297,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00298,32,Male,14,2020.42,144.31571428571428,7,7,0,Active Learners
+U00299,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00300,26,Female,2,487.92,243.96,1,1,3,Premium Learners
+U00301,26,Male,14,1201.4299999999998,85.81642857142856,10,4,0,Active Learners
+U00302,34,Female,1,37.89,37.89,0,1,2,Mature Budget Learners
+U00303,35,Male,14,1085.94,77.56714285714285,9,5,0,Active Learners
+U00304,35,Male,1,327.99,327.99,0,1,3,Premium Learners
+U00305,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00306,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00307,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00308,26,Male,4,790.47,197.6175,2,2,3,Premium Learners
+U00309,27,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00310,26,Female,11,465.17,42.28818181818182,8,3,0,Active Learners
+U00311,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00312,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00313,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00314,19,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00315,31,Female,12,972.29,81.02416666666666,7,5,0,Active Learners
+U00316,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00317,19,Male,3,57.32,19.106666666666666,2,1,1,Young Budget Learners
+U00318,20,Male,1,326.02,326.02,0,1,3,Premium Learners
+U00319,15,Female,1,346.71,346.71,0,1,3,Premium Learners
+U00320,29,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00321,28,Male,14,1822.94,130.21,7,7,0,Active Learners
+U00322,23,Male,14,626.3,44.73571428571428,10,4,0,Active Learners
+U00323,21,Female,15,948.99,63.266,11,4,0,Active Learners
+U00324,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00325,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00326,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00327,31,Female,4,177.34,44.335,3,1,2,Mature Budget Learners
+U00328,29,Female,15,1319.8899999999999,87.99266666666666,9,6,0,Active Learners
+U00329,20,Female,12,1632.4199999999998,136.035,7,5,0,Active Learners
+U00330,15,Female,14,1268.62,90.61571428571428,8,6,0,Active Learners
+U00331,17,Male,1,276.37,276.37,0,1,3,Premium Learners
+U00332,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00333,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00334,24,Female,13,887.52,68.27076923076923,8,5,0,Active Learners
+U00335,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00336,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00337,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00338,23,Female,14,832.77,59.48357142857143,10,4,0,Active Learners
+U00339,29,Male,16,2087.63,130.476875,9,7,0,Active Learners
+U00340,30,Male,14,1220.42,87.17285714285715,9,5,0,Active Learners
+U00341,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00342,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00343,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00344,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00345,16,Male,15,1367.21,91.14733333333334,11,4,0,Active Learners
+U00346,33,Female,3,326.02,108.67333333333333,2,1,2,Mature Budget Learners
+U00347,32,Female,2,346.71,173.355,1,1,2,Mature Budget Learners
+U00348,30,Female,1,299.57,299.57,0,1,3,Premium Learners
+U00349,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00350,17,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U00351,18,Female,13,777.1,59.776923076923076,9,4,0,Active Learners
+U00352,28,Male,15,1009.69,67.31266666666667,11,4,0,Active Learners
+U00353,34,Female,14,918.31,65.59357142857142,11,3,0,Active Learners
+U00354,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00355,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00356,21,Female,15,619.16,41.27733333333333,11,4,0,Active Learners
+U00357,15,Female,15,2191.98,146.132,6,9,0,Active Learners
+U00358,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00359,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00360,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00361,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00362,16,Male,13,1113.03,85.61769230769231,8,5,0,Active Learners
+U00363,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00364,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00365,30,Female,13,500.28000000000003,38.48307692307692,10,3,0,Active Learners
+U00366,28,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00367,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00368,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00369,19,Male,4,0.0,0.0,4,0,1,Young Budget Learners
+U00370,17,Male,2,606.96,303.48,0,2,3,Premium Learners
+U00371,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00372,23,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U00373,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00374,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00375,34,Female,1,326.02,326.02,0,1,3,Premium Learners
+U00376,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00377,21,Female,1,177.34,177.34,0,1,3,Premium Learners
+U00378,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00379,20,Male,14,3054.37,218.1692857142857,6,8,0,Active Learners
+U00380,23,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U00381,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00382,25,Male,3,394.26,131.42,2,1,2,Mature Budget Learners
+U00383,29,Female,15,1668.4,111.22666666666667,8,7,0,Active Learners
+U00384,32,Female,2,299.57,149.785,1,1,2,Mature Budget Learners
+U00385,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00386,29,Female,2,299.57,149.785,1,1,2,Mature Budget Learners
+U00387,29,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U00388,18,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00389,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00390,18,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00391,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00392,19,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00393,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00394,30,Female,11,38.67,3.5154545454545456,9,2,0,Active Learners
+U00395,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00396,30,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00397,16,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U00398,27,Female,3,117.68,39.22666666666667,2,1,2,Mature Budget Learners
+U00399,31,Female,12,1648.36,137.36333333333332,6,6,0,Active Learners
+U00400,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00401,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00402,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00403,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00404,21,Female,14,1617.6399999999999,115.54571428571428,6,8,0,Active Learners
+U00405,24,Male,2,689.3199999999999,344.65999999999997,0,2,3,Premium Learners
+U00406,33,Male,15,1417.44,94.49600000000001,10,5,0,Active Learners
+U00407,23,Male,15,1611.98,107.46533333333333,8,7,0,Active Learners
+U00408,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00409,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00410,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00411,17,Female,12,789.6700000000001,65.80583333333334,9,3,0,Active Learners
+U00412,24,Female,4,236.72000000000003,59.18000000000001,2,2,1,Young Budget Learners
+U00413,23,Male,2,472.28,236.14,1,1,3,Premium Learners
+U00414,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00415,31,Female,13,804.99,61.92230769230769,7,6,0,Active Learners
+U00416,17,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00417,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00418,23,Female,3,528.79,176.26333333333332,1,2,3,Premium Learners
+U00419,21,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U00420,24,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00421,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00422,15,Female,3,285.05,95.01666666666667,2,1,1,Young Budget Learners
+U00423,27,Female,12,1601.22,133.435,6,6,0,Active Learners
+U00424,35,Male,11,1213.72,110.33818181818182,6,5,0,Active Learners
+U00425,19,Male,1,490.9,490.9,0,1,3,Premium Learners
+U00426,21,Male,4,472.28,118.07,3,1,1,Young Budget Learners
+U00427,29,Female,16,1374.23,85.889375,11,5,0,Active Learners
+U00428,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00429,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00430,27,Male,1,487.92,487.92,0,1,3,Premium Learners
+U00431,15,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00432,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00433,32,Female,1,276.37,276.37,0,1,3,Premium Learners
+U00434,22,Male,1,177.34,177.34,0,1,3,Premium Learners
+U00435,34,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U00436,20,Female,1,490.9,490.9,0,1,3,Premium Learners
+U00437,28,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00438,21,Male,14,633.26,45.23285714285714,11,3,0,Active Learners
+U00439,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00440,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00441,19,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U00442,21,Female,1,285.05,285.05,0,1,3,Premium Learners
+U00443,21,Female,2,978.8199999999999,489.40999999999997,0,2,3,Premium Learners
+U00444,15,Female,13,1568.18,120.62923076923077,6,7,0,Active Learners
+U00445,31,Female,1,285.05,285.05,0,1,3,Premium Learners
+U00446,19,Female,2,53.86,26.93,1,1,1,Young Budget Learners
+U00447,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00448,27,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00449,33,Female,14,1328.04,94.86,9,5,0,Active Learners
+U00450,20,Male,12,1262.44,105.20333333333333,7,5,0,Active Learners
+U00451,20,Male,1,248.1,248.1,0,1,3,Premium Learners
+U00452,23,Male,3,57.32,19.106666666666666,2,1,1,Young Budget Learners
+U00453,20,Male,1,490.9,490.9,0,1,3,Premium Learners
+U00454,28,Female,4,758.12,189.53,2,2,3,Premium Learners
+U00455,19,Male,3,0.0,0.0,3,0,1,Young Budget Learners
+U00456,24,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00457,34,Female,2,37.89,18.945,1,1,2,Mature Budget Learners
+U00458,31,Female,4,207.27,51.8175,2,2,2,Mature Budget Learners
+U00459,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00460,24,Female,2,415.51,207.755,1,1,3,Premium Learners
+U00461,21,Female,2,490.9,245.45,1,1,3,Premium Learners
+U00462,30,Male,2,326.02,163.01,1,1,2,Mature Budget Learners
+U00463,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00464,25,Male,12,1024.06,85.33833333333332,8,4,0,Active Learners
+U00465,26,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U00466,32,Female,2,212.39,106.195,1,1,2,Mature Budget Learners
+U00467,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00468,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00469,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00470,18,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U00471,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00472,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00473,32,Female,3,342.61,114.20333333333333,2,1,2,Mature Budget Learners
+U00474,31,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U00475,24,Male,3,604.36,201.45333333333335,1,2,3,Premium Learners
+U00476,29,Female,2,276.37,138.185,1,1,2,Mature Budget Learners
+U00477,19,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U00478,30,Male,2,57.32,28.66,1,1,2,Mature Budget Learners
+U00479,33,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00480,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00481,32,Female,1,326.02,326.02,0,1,3,Premium Learners
+U00482,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00483,22,Male,1,487.92,487.92,0,1,3,Premium Learners
+U00484,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00485,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00486,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00487,15,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00488,20,Male,2,119.04,59.52,1,1,1,Young Budget Learners
+U00489,18,Male,3,448.12,149.37333333333333,1,2,1,Young Budget Learners
+U00490,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00491,20,Male,1,394.26,394.26,0,1,3,Premium Learners
+U00492,20,Female,1,177.34,177.34,0,1,1,Young Budget Learners
+U00493,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00494,26,Male,13,1007.0,77.46153846153847,9,4,0,Active Learners
+U00495,35,Female,2,285.05,142.525,1,1,2,Mature Budget Learners
+U00496,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00497,21,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00498,20,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00499,21,Male,1,415.51,415.51,0,1,3,Premium Learners
+U00500,16,Female,2,590.71,295.355,0,2,3,Premium Learners
+U00501,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00502,22,Female,2,0.78,0.39,1,1,1,Young Budget Learners
+U00503,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00504,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00505,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00506,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00507,15,Male,2,177.34,88.67,1,1,1,Young Budget Learners
+U00508,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00509,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00510,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00511,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00512,22,Male,2,326.02,163.01,1,1,3,Premium Learners
+U00513,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00514,30,Female,3,589.96,196.65333333333334,1,2,3,Premium Learners
+U00515,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00516,33,Female,1,177.34,177.34,0,1,2,Mature Budget Learners
+U00517,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00518,20,Female,1,415.51,415.51,0,1,3,Premium Learners
+U00519,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00520,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00521,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00522,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00523,31,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00524,24,Male,2,119.04,59.52,1,1,1,Young Budget Learners
+U00525,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00526,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00527,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00528,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00529,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00530,35,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U00531,24,Male,2,394.26,197.13,1,1,3,Premium Learners
+U00532,15,Female,1,472.28,472.28,0,1,3,Premium Learners
+U00533,29,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00534,27,Female,4,177.34,44.335,3,1,2,Mature Budget Learners
+U00535,23,Male,2,415.51,207.755,1,1,3,Premium Learners
+U00536,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00537,25,Female,2,346.71,173.355,1,1,3,Premium Learners
+U00538,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00539,25,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00540,15,Male,1,53.86,53.86,0,1,1,Young Budget Learners
+U00541,19,Male,3,330.07,110.02333333333333,1,2,1,Young Budget Learners
+U00542,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00543,18,Female,13,1371.22,105.47846153846154,8,5,0,Active Learners
+U00544,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00545,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00546,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00547,19,Female,1,177.34,177.34,0,1,1,Young Budget Learners
+U00548,32,Female,14,1922.05,137.2892857142857,8,6,0,Active Learners
+U00549,17,Female,1,53.86,53.86,0,1,1,Young Budget Learners
+U00550,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00551,35,Male,4,234.66,58.665,2,2,2,Mature Budget Learners
+U00552,30,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00553,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00554,18,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00555,17,Female,1,415.51,415.51,0,1,3,Premium Learners
+U00556,25,Female,14,1315.72,93.98,9,5,0,Active Learners
+U00557,31,Male,2,0.78,0.39,1,1,2,Mature Budget Learners
+U00558,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00559,20,Male,11,719.21,65.38272727272728,7,4,0,Active Learners
+U00560,32,Male,2,790.47,395.235,0,2,3,Premium Learners
+U00561,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00562,23,Female,15,1598.45,106.56333333333333,7,8,0,Active Learners
+U00563,31,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00564,15,Male,1,53.86,53.86,0,1,1,Young Budget Learners
+U00565,28,Male,2,248.1,124.05,1,1,2,Mature Budget Learners
+U00566,31,Male,2,0.78,0.39,1,1,2,Mature Budget Learners
+U00567,20,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00568,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00569,15,Female,14,1063.45,75.96071428571429,9,5,0,Active Learners
+U00570,27,Male,14,777.67,55.54785714285714,10,4,0,Active Learners
+U00571,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00572,32,Male,13,567.28,43.636923076923075,9,4,0,Active Learners
+U00573,30,Male,11,1047.29,95.20818181818181,6,5,0,Active Learners
+U00574,33,Female,14,779.6099999999999,55.686428571428564,9,5,0,Active Learners
+U00575,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00576,16,Male,13,1001.74,77.05692307692308,8,5,0,Active Learners
+U00577,17,Female,1,342.61,342.61,0,1,3,Premium Learners
+U00578,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00579,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00580,24,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00581,32,Female,2,89.59,44.795,1,1,2,Mature Budget Learners
+U00582,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00583,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00584,31,Female,14,2559.85,182.84642857142856,5,9,0,Active Learners
+U00585,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00586,21,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00587,22,Female,2,346.71,173.355,1,1,3,Premium Learners
+U00588,24,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U00589,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00590,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00591,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00592,18,Female,14,963.18,68.79857142857142,12,2,0,Active Learners
+U00593,23,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U00594,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00595,29,Male,14,1075.46,76.81857142857143,10,4,0,Active Learners
+U00596,26,Male,2,177.34,88.67,1,1,2,Mature Budget Learners
+U00597,28,Female,1,248.1,248.1,0,1,3,Premium Learners
+U00598,28,Male,1,415.51,415.51,0,1,3,Premium Learners
+U00599,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00600,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00601,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00602,25,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00603,35,Male,2,0.78,0.39,1,1,2,Mature Budget Learners
+U00604,30,Female,14,662.4399999999999,47.317142857142855,11,3,0,Active Learners
+U00605,30,Female,3,117.68,39.22666666666667,2,1,2,Mature Budget Learners
+U00606,33,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00607,30,Male,2,285.99,142.995,0,2,2,Mature Budget Learners
+U00608,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00609,33,Female,4,327.99,81.9975,3,1,2,Mature Budget Learners
+U00610,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00611,30,Male,2,415.51,207.755,1,1,3,Premium Learners
+U00612,23,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U00613,24,Male,2,490.9,245.45,1,1,3,Premium Learners
+U00614,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00615,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00616,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00617,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00618,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00619,32,Female,12,636.6500000000001,53.054166666666674,8,4,0,Active Learners
+U00620,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00621,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00622,28,Female,13,524.05,40.31153846153846,11,2,0,Active Learners
+U00623,23,Female,2,119.04,59.52,1,1,1,Young Budget Learners
+U00624,34,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00625,28,Male,4,394.26,98.565,3,1,2,Mature Budget Learners
+U00626,19,Male,1,177.34,177.34,0,1,1,Young Budget Learners
+U00627,34,Female,4,487.92,121.98,3,1,2,Mature Budget Learners
+U00628,32,Female,2,472.28,236.14,1,1,3,Premium Learners
+U00629,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00630,17,Male,3,296.38,98.79333333333334,1,2,1,Young Budget Learners
+U00631,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00632,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00633,35,Female,14,1177.45,84.10357142857143,8,6,0,Active Learners
+U00634,15,Female,3,276.37,92.12333333333333,2,1,1,Young Budget Learners
+U00635,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00636,21,Female,13,1701.73,130.9023076923077,9,4,0,Active Learners
+U00637,22,Female,2,529.6,264.8,0,2,3,Premium Learners
+U00638,19,Female,2,57.32,28.66,1,1,1,Young Budget Learners
+U00639,33,Female,14,1010.86,72.20428571428572,9,5,0,Active Learners
+U00640,31,Male,1,490.9,490.9,0,1,3,Premium Learners
+U00641,32,Male,1,342.61,342.61,0,1,3,Premium Learners
+U00642,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00643,20,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00644,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00645,23,Female,1,299.57,299.57,0,1,3,Premium Learners
+U00646,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00647,26,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00648,19,Male,2,472.28,236.14,1,1,3,Premium Learners
+U00649,32,Male,1,415.51,415.51,0,1,3,Premium Learners
+U00650,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00651,29,Male,4,296.38,74.095,2,2,2,Mature Budget Learners
+U00652,16,Female,2,394.26,197.13,1,1,1,Young Budget Learners
+U00653,15,Male,1,346.71,346.71,0,1,3,Premium Learners
+U00654,24,Male,2,53.86,26.93,1,1,1,Young Budget Learners
+U00655,33,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U00656,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00657,23,Male,1,89.59,89.59,0,1,1,Young Budget Learners
+U00658,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00659,33,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00660,22,Male,2,577.51,288.755,0,2,3,Premium Learners
+U00661,23,Female,4,212.39,53.0975,3,1,1,Young Budget Learners
+U00662,30,Female,1,285.05,285.05,0,1,3,Premium Learners
+U00663,35,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00664,17,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U00665,35,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U00666,30,Female,12,969.72,80.81,8,4,0,Active Learners
+U00667,18,Female,2,212.39,106.195,1,1,1,Young Budget Learners
+U00668,34,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00669,20,Female,1,248.1,248.1,0,1,3,Premium Learners
+U00670,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00671,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00672,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00673,24,Female,2,380.5,190.25,0,2,3,Premium Learners
+U00674,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00675,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00676,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00677,35,Female,1,415.51,415.51,0,1,3,Premium Learners
+U00678,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00679,28,Male,1,276.37,276.37,0,1,3,Premium Learners
+U00680,35,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00681,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00682,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00683,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00684,28,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00685,29,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00686,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00687,29,Female,15,1775.49,118.366,7,8,0,Active Learners
+U00688,30,Female,2,0.78,0.39,1,1,2,Mature Budget Learners
+U00689,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00690,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00691,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00692,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00693,35,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U00694,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00695,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00696,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00697,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00698,32,Female,2,37.89,18.945,1,1,2,Mature Budget Learners
+U00699,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00700,25,Male,1,117.68,117.68,0,1,2,Mature Budget Learners
+U00701,32,Male,14,1435.67,102.54785714285715,9,5,0,Active Learners
+U00702,22,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00703,32,Female,3,469.37,156.45666666666668,1,2,2,Mature Budget Learners
+U00704,30,Male,13,1528.24,117.55692307692308,7,6,0,Active Learners
+U00705,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00706,21,Male,2,787.49,393.745,0,2,3,Premium Learners
+U00707,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00708,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00709,23,Female,14,1042.92,74.49428571428572,11,3,0,Active Learners
+U00710,19,Male,1,248.1,248.1,0,1,3,Premium Learners
+U00711,27,Male,2,327.99,163.995,1,1,3,Premium Learners
+U00712,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00713,17,Female,1,472.28,472.28,0,1,3,Premium Learners
+U00714,25,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00715,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00716,29,Male,4,295.02,73.755,2,2,2,Mature Budget Learners
+U00717,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00718,27,Female,2,285.05,142.525,1,1,2,Mature Budget Learners
+U00719,25,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U00720,17,Female,1,415.51,415.51,0,1,3,Premium Learners
+U00721,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00722,16,Female,3,276.37,92.12333333333333,2,1,1,Young Budget Learners
+U00723,35,Male,14,1213.66,86.69000000000001,8,6,0,Active Learners
+U00724,16,Female,15,1375.81,91.72066666666666,11,4,0,Active Learners
+U00725,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00726,26,Female,1,472.28,472.28,0,1,3,Premium Learners
+U00727,33,Female,4,389.73,97.4325,2,2,2,Mature Budget Learners
+U00728,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00729,30,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00730,30,Male,2,487.92,243.96,1,1,3,Premium Learners
+U00731,16,Male,2,285.05,142.525,1,1,1,Young Budget Learners
+U00732,22,Male,1,394.26,394.26,0,1,3,Premium Learners
+U00733,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00734,20,Male,4,299.57,74.8925,3,1,1,Young Budget Learners
+U00735,17,Male,2,212.39,106.195,1,1,1,Young Budget Learners
+U00736,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00737,18,Male,2,207.27,103.635,0,2,1,Young Budget Learners
+U00738,29,Female,3,250.27999999999997,83.42666666666666,1,2,2,Mature Budget Learners
+U00739,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00740,34,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00741,33,Female,4,461.65000000000003,115.41250000000001,2,2,2,Mature Budget Learners
+U00742,29,Male,1,327.99,327.99,0,1,3,Premium Learners
+U00743,19,Male,4,37.89,9.4725,3,1,1,Young Budget Learners
+U00744,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00745,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00746,28,Male,2,276.37,138.185,1,1,2,Mature Budget Learners
+U00747,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00748,30,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00749,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00750,23,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00751,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00752,30,Male,13,1666.6499999999999,128.20384615384614,8,5,0,Active Learners
+U00753,28,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00754,33,Male,1,490.9,490.9,0,1,3,Premium Learners
+U00755,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00756,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00757,22,Female,1,53.86,53.86,0,1,1,Young Budget Learners
+U00758,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00759,22,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U00760,21,Female,13,1583.69,121.8223076923077,8,5,0,Active Learners
+U00761,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00762,22,Female,1,346.71,346.71,0,1,3,Premium Learners
+U00763,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00764,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00765,31,Female,11,1188.0,108.0,7,4,0,Active Learners
+U00766,31,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00767,16,Female,14,1529.52,109.25142857142858,9,5,0,Active Learners
+U00768,19,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00769,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00770,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00771,18,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00772,24,Female,13,342.61,26.354615384615386,12,1,0,Active Learners
+U00773,25,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U00774,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00775,29,Female,14,1391.4,99.38571428571429,8,6,0,Active Learners
+U00776,26,Female,1,490.9,490.9,0,1,3,Premium Learners
+U00777,29,Male,4,999.88,249.97,1,3,3,Premium Learners
+U00778,33,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00779,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00780,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00781,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00782,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00783,35,Female,2,57.32,28.66,1,1,2,Mature Budget Learners
+U00784,22,Female,2,299.57,149.785,1,1,1,Young Budget Learners
+U00785,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00786,32,Female,13,1193.7,91.82307692307693,8,5,0,Active Learners
+U00787,29,Female,9,510.16999999999996,56.68555555555555,7,2,0,Active Learners
+U00788,24,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00789,17,Female,2,37.89,18.945,1,1,1,Young Budget Learners
+U00790,16,Female,2,347.48999999999995,173.74499999999998,0,2,1,Young Budget Learners
+U00791,34,Female,2,89.59,44.795,1,1,2,Mature Budget Learners
+U00792,20,Male,1,346.71,346.71,0,1,3,Premium Learners
+U00793,19,Male,4,212.39,53.0975,3,1,1,Young Budget Learners
+U00794,23,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00795,34,Female,3,285.05,95.01666666666667,2,1,2,Mature Budget Learners
+U00796,22,Female,2,212.39,106.195,1,1,1,Young Budget Learners
+U00797,20,Male,3,0.0,0.0,3,0,1,Young Budget Learners
+U00798,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00799,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00800,29,Female,2,415.51,207.755,1,1,3,Premium Learners
+U00801,32,Female,2,415.51,207.755,1,1,3,Premium Learners
+U00802,31,Male,2,119.04,59.52,1,1,2,Mature Budget Learners
+U00803,26,Male,3,276.37,92.12333333333333,2,1,2,Mature Budget Learners
+U00804,24,Female,2,89.59,44.795,1,1,1,Young Budget Learners
+U00805,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00806,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00807,35,Female,1,342.61,342.61,0,1,3,Premium Learners
+U00808,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00809,24,Male,1,490.9,490.9,0,1,3,Premium Learners
+U00810,28,Male,1,276.37,276.37,0,1,3,Premium Learners
+U00811,25,Female,3,487.92,162.64000000000001,2,1,3,Premium Learners
+U00812,24,Female,3,285.05,95.01666666666667,2,1,1,Young Budget Learners
+U00813,33,Male,4,0.0,0.0,4,0,2,Mature Budget Learners
+U00814,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00815,17,Male,2,415.51,207.755,1,1,3,Premium Learners
+U00816,34,Male,3,89.59,29.863333333333333,2,1,2,Mature Budget Learners
+U00817,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00818,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00819,28,Female,14,1143.41,81.67214285714286,9,5,0,Active Learners
+U00820,31,Female,3,487.92,162.64000000000001,2,1,2,Mature Budget Learners
+U00821,23,Male,13,1597.3,122.86923076923077,6,7,0,Active Learners
+U00822,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00823,22,Male,1,212.39,212.39,0,1,3,Premium Learners
+U00824,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00825,26,Male,3,487.92,162.64000000000001,2,1,3,Premium Learners
+U00826,16,Male,1,53.86,53.86,0,1,1,Young Budget Learners
+U00827,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00828,25,Male,3,592.85,197.61666666666667,1,2,3,Premium Learners
+U00829,22,Male,16,1338.31,83.644375,12,4,0,Active Learners
+U00830,26,Female,1,326.02,326.02,0,1,3,Premium Learners
+U00831,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00832,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00833,32,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00834,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00835,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00836,29,Female,15,931.7,62.11333333333334,10,5,0,Active Learners
+U00837,28,Male,4,285.05,71.2625,3,1,2,Mature Budget Learners
+U00838,25,Female,12,1027.19,85.59916666666668,8,4,0,Active Learners
+U00839,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00840,18,Male,3,394.26,131.42,2,1,1,Young Budget Learners
+U00841,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00842,21,Female,2,89.59,44.795,1,1,1,Young Budget Learners
+U00843,21,Male,1,276.37,276.37,0,1,3,Premium Learners
+U00844,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00845,25,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U00846,16,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U00847,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00848,28,Male,4,415.51,103.8775,3,1,2,Mature Budget Learners
+U00849,20,Male,2,248.1,124.05,1,1,1,Young Budget Learners
+U00850,26,Male,15,897.95,59.86333333333334,11,4,0,Active Learners
+U00851,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00852,23,Male,13,1579.1399999999999,121.47230769230768,9,4,0,Active Learners
+U00853,24,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00854,28,Male,2,299.57,149.785,1,1,2,Mature Budget Learners
+U00855,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00856,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00857,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00858,20,Male,15,396.47,26.431333333333335,13,2,0,Active Learners
+U00859,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00860,23,Female,1,490.9,490.9,0,1,3,Premium Learners
+U00861,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00862,18,Female,1,487.92,487.92,0,1,3,Premium Learners
+U00863,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00864,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00865,27,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00866,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00867,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00868,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00869,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00870,22,Male,15,966.14,64.40933333333334,10,5,0,Active Learners
+U00871,26,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00872,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00873,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00874,25,Male,12,2175.74,181.31166666666664,5,7,0,Active Learners
+U00875,23,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U00876,27,Male,14,2352.5,168.03571428571428,6,8,0,Active Learners
+U00877,35,Male,1,490.9,490.9,0,1,3,Premium Learners
+U00878,31,Male,1,177.34,177.34,0,1,2,Mature Budget Learners
+U00879,18,Female,3,389.15999999999997,129.72,1,2,1,Young Budget Learners
+U00880,15,Male,1,177.34,177.34,0,1,1,Young Budget Learners
+U00881,34,Female,16,2703.36,168.96,7,9,0,Active Learners
+U00882,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00883,27,Female,3,472.28,157.42666666666665,2,1,3,Premium Learners
+U00884,19,Male,1,487.92,487.92,0,1,3,Premium Learners
+U00885,28,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U00886,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00887,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00888,15,Male,4,491.67999999999995,122.91999999999999,2,2,1,Young Budget Learners
+U00889,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00890,31,Female,2,299.57,149.785,1,1,2,Mature Budget Learners
+U00891,28,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00892,35,Male,4,0.0,0.0,4,0,2,Mature Budget Learners
+U00893,15,Male,12,1271.25,105.9375,7,5,0,Active Learners
+U00894,28,Female,3,511.94,170.64666666666668,1,2,3,Premium Learners
+U00895,15,Male,4,548.22,137.055,2,2,1,Young Budget Learners
+U00896,29,Female,4,118.46000000000001,29.615000000000002,2,2,2,Mature Budget Learners
+U00897,20,Male,1,177.34,177.34,0,1,1,Young Budget Learners
+U00898,24,Female,12,663.22,55.26833333333334,8,4,0,Active Learners
+U00899,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00900,26,Female,2,119.04,59.52,1,1,2,Mature Budget Learners
+U00901,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00902,29,Male,2,248.1,124.05,1,1,2,Mature Budget Learners
+U00903,29,Female,13,1238.72,95.28615384615385,9,4,0,Active Learners
+U00904,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00905,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00906,34,Female,1,299.57,299.57,0,1,3,Premium Learners
+U00907,23,Female,12,2048.18,170.68166666666664,6,6,0,Active Learners
+U00908,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00909,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00910,20,Female,3,367.14,122.38,1,2,1,Young Budget Learners
+U00911,15,Female,10,996.65,99.66499999999999,7,3,0,Active Learners
+U00912,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00913,35,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U00914,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00915,24,Female,13,1343.61,103.35461538461537,8,5,0,Active Learners
+U00916,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00917,28,Female,15,1319.9099999999999,87.99399999999999,10,5,0,Active Learners
+U00918,35,Male,1,299.57,299.57,0,1,3,Premium Learners
+U00919,28,Male,14,1415.33,101.095,10,4,0,Active Learners
+U00920,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00921,26,Male,1,487.92,487.92,0,1,3,Premium Learners
+U00922,31,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00923,29,Female,3,511.94,170.64666666666668,1,2,3,Premium Learners
+U00924,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00925,31,Male,2,490.9,245.45,1,1,3,Premium Learners
+U00926,32,Male,2,342.61,171.305,1,1,2,Mature Budget Learners
+U00927,26,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00928,33,Female,12,1050.48,87.54,8,4,0,Active Learners
+U00929,25,Female,4,444.48,111.12,1,3,3,Premium Learners
+U00930,34,Male,3,534.55,178.1833333333333,1,2,3,Premium Learners
+U00931,31,Male,1,117.68,117.68,0,1,2,Mature Budget Learners
+U00932,21,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U00933,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00934,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00935,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00936,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00937,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00938,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00939,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00940,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00941,20,Female,2,285.05,142.525,1,1,1,Young Budget Learners
+U00942,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00943,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00944,28,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U00945,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00946,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00947,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00948,34,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00949,16,Male,4,0.0,0.0,4,0,1,Young Budget Learners
+U00950,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00951,15,Male,2,342.61,171.305,1,1,1,Young Budget Learners
+U00952,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00953,31,Male,3,89.59,29.863333333333333,2,1,2,Mature Budget Learners
+U00954,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00955,35,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U00956,21,Female,1,327.99,327.99,0,1,3,Premium Learners
+U00957,22,Male,3,212.39,70.79666666666667,2,1,1,Young Budget Learners
+U00958,28,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00959,22,Male,13,1444.05,111.08076923076922,7,6,0,Active Learners
+U00960,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00961,31,Male,14,1242.93,88.7807142857143,8,6,0,Active Learners
+U00962,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00963,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U00964,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00965,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00966,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00967,15,Male,14,816.75,58.339285714285715,11,3,0,Active Learners
+U00968,21,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U00969,29,Male,1,248.1,248.1,0,1,3,Premium Learners
+U00970,18,Male,1,285.05,285.05,0,1,3,Premium Learners
+U00971,19,Female,3,490.9,163.63333333333333,2,1,1,Young Budget Learners
+U00972,27,Female,4,591.3199999999999,147.82999999999998,2,2,3,Premium Learners
+U00973,22,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U00974,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00975,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00976,30,Male,12,1462.63,121.88583333333334,7,5,0,Active Learners
+U00977,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00978,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00979,16,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U00980,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00981,34,Male,13,1437.21,110.55461538461539,7,6,0,Active Learners
+U00982,27,Female,1,346.71,346.71,0,1,3,Premium Learners
+U00983,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00984,27,Male,1,415.51,415.51,0,1,3,Premium Learners
+U00985,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00986,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00987,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00988,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U00989,26,Male,12,993.62,82.80166666666666,8,4,0,Active Learners
+U00990,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00991,30,Male,1,89.59,89.59,0,1,2,Mature Budget Learners
+U00992,22,Female,4,952.31,238.0775,1,3,3,Premium Learners
+U00993,17,Male,1,326.02,326.02,0,1,3,Premium Learners
+U00994,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U00995,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U00996,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U00997,34,Female,15,460.49,30.699333333333335,13,2,0,Active Learners
+U00998,18,Male,2,327.99,163.995,1,1,1,Young Budget Learners
+U00999,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01000,16,Female,12,1151.4199999999998,95.95166666666665,6,6,0,Active Learners
+U01001,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01002,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01003,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01004,16,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01005,19,Male,1,119.04,119.04,0,1,1,Young Budget Learners
+U01006,19,Male,2,37.89,18.945,1,1,1,Young Budget Learners
+U01007,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01008,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01009,15,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U01010,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01011,18,Male,1,248.1,248.1,0,1,3,Premium Learners
+U01012,35,Female,1,327.99,327.99,0,1,3,Premium Learners
+U01013,22,Male,3,299.57,99.85666666666667,2,1,1,Young Budget Learners
+U01014,17,Male,3,0.0,0.0,3,0,1,Young Budget Learners
+U01015,29,Male,15,1192.84,79.52266666666667,8,7,0,Active Learners
+U01016,27,Female,2,57.32,28.66,1,1,2,Mature Budget Learners
+U01017,21,Female,2,611.0699999999999,305.53499999999997,0,2,3,Premium Learners
+U01018,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01019,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01020,28,Male,12,1169.1499999999999,97.42916666666666,6,6,0,Active Learners
+U01021,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01022,17,Male,13,869.3,66.86923076923077,9,4,0,Active Learners
+U01023,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01024,17,Female,3,487.92,162.64000000000001,2,1,1,Young Budget Learners
+U01025,34,Male,1,490.9,490.9,0,1,3,Premium Learners
+U01026,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01027,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01028,23,Female,2,327.99,163.995,1,1,3,Premium Learners
+U01029,15,Male,1,119.04,119.04,0,1,1,Young Budget Learners
+U01030,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01031,15,Male,13,1539.38,118.41384615384617,8,5,0,Active Learners
+U01032,16,Male,14,1389.57,99.255,9,5,0,Active Learners
+U01033,30,Male,13,1830.5,140.80769230769232,6,7,0,Active Learners
+U01034,18,Female,12,149.07,12.4225,9,3,0,Active Learners
+U01035,33,Male,3,772.97,257.6566666666667,1,2,3,Premium Learners
+U01036,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01037,32,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01038,33,Male,1,342.61,342.61,0,1,3,Premium Learners
+U01039,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01040,21,Female,1,285.05,285.05,0,1,3,Premium Learners
+U01041,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01042,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01043,19,Female,4,57.32,14.33,3,1,1,Young Budget Learners
+U01044,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01045,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01046,28,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U01047,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01048,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01049,34,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01050,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01051,18,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01052,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01053,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01054,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01055,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01056,15,Male,2,0.78,0.39,1,1,1,Young Budget Learners
+U01057,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01058,34,Female,2,606.65,303.325,0,2,3,Premium Learners
+U01059,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01060,34,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U01061,22,Female,2,342.61,171.305,1,1,3,Premium Learners
+U01062,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01063,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01064,26,Female,2,487.92,243.96,1,1,3,Premium Learners
+U01065,15,Male,4,327.99,81.9975,3,1,1,Young Budget Learners
+U01066,19,Female,12,970.1700000000001,80.84750000000001,9,3,0,Active Learners
+U01067,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01068,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01069,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01070,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01071,19,Female,2,497.44,248.72,0,2,3,Premium Learners
+U01072,32,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01073,23,Male,2,748.65,374.325,0,2,3,Premium Learners
+U01074,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01075,17,Male,2,490.9,245.45,1,1,3,Premium Learners
+U01076,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01077,24,Female,2,490.9,245.45,1,1,3,Premium Learners
+U01078,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01079,21,Male,13,37.89,2.914615384615385,12,1,0,Active Learners
+U01080,30,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U01081,26,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01082,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01083,29,Male,15,1779.54,118.636,8,7,0,Active Learners
+U01084,24,Male,13,2165.7799999999997,166.59846153846152,6,7,0,Active Learners
+U01085,26,Female,2,119.04,59.52,1,1,2,Mature Budget Learners
+U01086,29,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U01087,19,Male,1,299.57,299.57,0,1,3,Premium Learners
+U01088,21,Male,2,451.58,225.79,0,2,3,Premium Learners
+U01089,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01090,25,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01091,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01092,34,Female,15,2119.66,141.31066666666666,10,5,0,Active Learners
+U01093,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01094,30,Male,2,285.05,142.525,1,1,2,Mature Budget Learners
+U01095,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01096,18,Male,16,769.7199999999999,48.107499999999995,12,4,0,Active Learners
+U01097,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01098,17,Female,4,1181.75,295.4375,1,3,3,Premium Learners
+U01099,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01100,24,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01101,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01102,23,Female,2,276.37,138.185,1,1,1,Young Budget Learners
+U01103,22,Male,4,394.26,98.565,3,1,1,Young Budget Learners
+U01104,29,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U01105,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01106,31,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01107,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01108,16,Male,4,276.37,69.0925,3,1,1,Young Budget Learners
+U01109,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01110,23,Female,2,37.89,18.945,1,1,1,Young Budget Learners
+U01111,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01112,24,Female,1,212.39,212.39,0,1,3,Premium Learners
+U01113,22,Female,1,487.92,487.92,0,1,3,Premium Learners
+U01114,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01115,18,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01116,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01117,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01118,31,Male,1,119.04,119.04,0,1,2,Mature Budget Learners
+U01119,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01120,35,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U01121,20,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U01122,29,Female,2,212.39,106.195,1,1,2,Mature Budget Learners
+U01123,29,Female,15,1720.26,114.684,8,7,0,Active Learners
+U01124,30,Female,3,342.61,114.20333333333333,2,1,2,Mature Budget Learners
+U01125,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01126,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01127,28,Female,3,119.04,39.68,2,1,2,Mature Budget Learners
+U01128,31,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01129,28,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01130,28,Male,1,53.86,53.86,0,1,2,Mature Budget Learners
+U01131,25,Male,3,0.78,0.26,2,1,2,Mature Budget Learners
+U01132,27,Female,4,425.44,106.36,2,2,2,Mature Budget Learners
+U01133,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01134,19,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01135,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01136,35,Male,1,212.39,212.39,0,1,2,Mature Budget Learners
+U01137,28,Female,2,487.92,243.96,1,1,3,Premium Learners
+U01138,22,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U01139,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01140,29,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U01141,17,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01142,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01143,31,Male,14,1018.19,72.72785714285715,9,5,0,Active Learners
+U01144,29,Female,2,346.71,173.355,1,1,3,Premium Learners
+U01145,15,Female,1,472.28,472.28,0,1,3,Premium Learners
+U01146,15,Male,13,178.12,13.701538461538462,11,2,0,Active Learners
+U01147,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01148,28,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01149,26,Female,4,1263.87,315.9675,1,3,3,Premium Learners
+U01150,20,Male,1,53.86,53.86,0,1,1,Young Budget Learners
+U01151,28,Female,14,1085.1599999999999,77.51142857142857,10,4,0,Active Learners
+U01152,34,Male,1,346.71,346.71,0,1,3,Premium Learners
+U01153,15,Female,1,342.61,342.61,0,1,3,Premium Learners
+U01154,24,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01155,32,Female,4,212.39,53.0975,3,1,2,Mature Budget Learners
+U01156,30,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01157,31,Female,4,487.92,121.98,3,1,2,Mature Budget Learners
+U01158,35,Male,12,1213.9299999999998,101.16083333333331,8,4,0,Active Learners
+U01159,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01160,15,Female,4,266.25,66.5625,2,2,1,Young Budget Learners
+U01161,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01162,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01163,24,Male,13,1719.94,132.30307692307693,8,5,0,Active Learners
+U01164,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01165,24,Male,2,346.71,173.355,1,1,3,Premium Learners
+U01166,21,Male,2,285.05,142.525,1,1,1,Young Budget Learners
+U01167,16,Female,11,645.69,58.69909090909091,7,4,0,Active Learners
+U01168,27,Female,1,37.89,37.89,0,1,2,Mature Budget Learners
+U01169,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01170,27,Female,14,2739.04,195.6457142857143,4,10,0,Active Learners
+U01171,19,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01172,30,Male,3,301.98,100.66000000000001,1,2,2,Mature Budget Learners
+U01173,26,Female,3,346.71,115.57,2,1,2,Mature Budget Learners
+U01174,15,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U01175,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01176,20,Male,3,0.0,0.0,3,0,1,Young Budget Learners
+U01177,16,Male,13,538.86,41.45076923076923,9,4,0,Active Learners
+U01178,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01179,31,Female,2,594.81,297.405,0,2,3,Premium Learners
+U01180,18,Male,13,1707.59,131.3530769230769,6,7,0,Active Learners
+U01181,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01182,25,Female,3,383.34,127.77999999999999,1,2,3,Premium Learners
+U01183,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01184,31,Male,1,53.86,53.86,0,1,2,Mature Budget Learners
+U01185,28,Male,2,670.63,335.315,0,2,3,Premium Learners
+U01186,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01187,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01188,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01189,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01190,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01191,28,Female,1,472.28,472.28,0,1,3,Premium Learners
+U01192,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01193,20,Female,2,487.92,243.96,1,1,3,Premium Learners
+U01194,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01195,23,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01196,21,Female,2,277.15,138.575,0,2,1,Young Budget Learners
+U01197,28,Male,14,632.95,45.21071428571429,9,5,0,Active Learners
+U01198,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01199,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01200,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01201,28,Male,1,177.34,177.34,0,1,3,Premium Learners
+U01202,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01203,15,Male,16,1827.61,114.225625,8,8,0,Active Learners
+U01204,17,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01205,27,Male,2,330.07,165.035,0,2,3,Premium Learners
+U01206,15,Female,1,37.89,37.89,0,1,1,Young Budget Learners
+U01207,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01208,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01209,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01210,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01211,32,Female,1,490.9,490.9,0,1,3,Premium Learners
+U01212,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01213,20,Female,1,177.34,177.34,0,1,1,Young Budget Learners
+U01214,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01215,15,Female,1,490.9,490.9,0,1,3,Premium Learners
+U01216,15,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U01217,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01218,34,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01219,16,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U01220,29,Female,1,285.05,285.05,0,1,3,Premium Learners
+U01221,32,Male,13,1246.52,95.88615384615385,7,6,0,Active Learners
+U01222,19,Female,3,415.51,138.50333333333333,2,1,1,Young Budget Learners
+U01223,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01224,23,Female,11,1662.67,151.1518181818182,5,6,0,Active Learners
+U01225,30,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01226,31,Female,2,276.37,138.185,1,1,2,Mature Budget Learners
+U01227,15,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01228,28,Male,4,432.15,108.0375,2,2,2,Mature Budget Learners
+U01229,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01230,23,Female,3,37.89,12.63,2,1,1,Young Budget Learners
+U01231,21,Female,14,1794.67,128.19071428571428,6,8,0,Active Learners
+U01232,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01233,28,Male,11,1564.55,142.23181818181817,5,6,0,Active Learners
+U01234,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01235,27,Female,14,1659.11,118.50785714285713,7,7,0,Active Learners
+U01236,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01237,24,Male,13,1279.42,98.41692307692308,8,5,0,Active Learners
+U01238,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01239,20,Male,12,2182.67,181.88916666666668,6,6,0,Active Learners
+U01240,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01241,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01242,22,Male,2,37.89,18.945,1,1,1,Young Budget Learners
+U01243,31,Female,2,326.02,163.01,1,1,2,Mature Budget Learners
+U01244,30,Female,14,1829.42,130.67285714285714,9,5,0,Active Learners
+U01245,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01246,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01247,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01248,16,Male,2,0.78,0.39,1,1,1,Young Budget Learners
+U01249,25,Male,14,2031.51,145.10785714285714,7,7,0,Active Learners
+U01250,27,Female,15,578.35,38.556666666666665,12,3,0,Active Learners
+U01251,29,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01252,19,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01253,17,Male,1,212.39,212.39,0,1,3,Premium Learners
+U01254,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01255,29,Female,4,178.12,44.53,2,2,2,Mature Budget Learners
+U01256,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01257,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01258,25,Male,4,837.6099999999999,209.40249999999997,2,2,3,Premium Learners
+U01259,18,Female,1,394.26,394.26,0,1,3,Premium Learners
+U01260,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01261,25,Male,13,1543.8000000000002,118.75384615384617,7,6,0,Active Learners
+U01262,29,Female,4,577.51,144.3775,2,2,3,Premium Learners
+U01263,17,Female,1,490.9,490.9,0,1,3,Premium Learners
+U01264,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01265,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01266,18,Female,14,1950.9,139.35,6,8,0,Active Learners
+U01267,30,Female,14,1581.46,112.96142857142857,9,5,0,Active Learners
+U01268,33,Male,13,1192.24,91.71076923076923,8,5,0,Active Learners
+U01269,25,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01270,19,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01271,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01272,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01273,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01274,32,Female,1,346.71,346.71,0,1,3,Premium Learners
+U01275,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01276,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01277,26,Female,12,177.34,14.778333333333334,11,1,0,Active Learners
+U01278,16,Female,2,89.59,44.795,1,1,1,Young Budget Learners
+U01279,29,Female,3,299.57,99.85666666666667,2,1,2,Mature Budget Learners
+U01280,26,Female,12,913.6500000000001,76.1375,8,4,0,Active Learners
+U01281,23,Female,13,875.9000000000001,67.37692307692308,9,4,0,Active Learners
+U01282,26,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U01283,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01284,34,Female,15,2437.75,162.51666666666668,8,7,0,Active Learners
+U01285,35,Female,4,0.78,0.195,3,1,2,Mature Budget Learners
+U01286,27,Male,13,1821.19,140.09153846153848,8,5,0,Active Learners
+U01287,33,Female,12,1971.19,164.26583333333335,6,6,0,Active Learners
+U01288,18,Male,2,177.34,88.67,1,1,1,Young Budget Learners
+U01289,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01290,16,Male,14,506.84000000000003,36.20285714285715,11,3,0,Active Learners
+U01291,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01292,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01293,33,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01294,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01295,34,Female,4,395.41,98.8525,2,2,2,Mature Budget Learners
+U01296,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01297,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01298,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01299,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01300,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01301,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01302,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01303,23,Female,2,117.68,58.84,1,1,1,Young Budget Learners
+U01304,33,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01305,22,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01306,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01307,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01308,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01309,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01310,21,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01311,27,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01312,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01313,31,Male,3,248.1,82.7,2,1,2,Mature Budget Learners
+U01314,26,Female,2,299.57,149.785,1,1,3,Premium Learners
+U01315,33,Male,13,1870.02,143.8476923076923,7,6,0,Active Learners
+U01316,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01317,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01318,18,Female,14,1337.15,95.51071428571429,9,5,0,Active Learners
+U01319,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01320,20,Male,4,285.05,71.2625,3,1,1,Young Budget Learners
+U01321,35,Male,14,852.9399999999999,60.92428571428571,10,4,0,Active Learners
+U01322,26,Female,12,760.6400000000001,63.38666666666668,8,4,0,Active Learners
+U01323,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01324,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01325,18,Female,2,177.34,88.67,1,1,1,Young Budget Learners
+U01326,15,Female,2,0.78,0.39,1,1,1,Young Budget Learners
+U01327,23,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01328,27,Male,1,248.1,248.1,0,1,3,Premium Learners
+U01329,15,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01330,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01331,16,Male,13,1288.06,99.08153846153846,7,6,0,Active Learners
+U01332,20,Male,12,1377.3400000000001,114.77833333333335,6,6,0,Active Learners
+U01333,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01334,35,Female,13,661.19,50.860769230769236,10,3,0,Active Learners
+U01335,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01336,33,Male,14,870.65,62.18928571428571,10,4,0,Active Learners
+U01337,32,Female,16,1242.9,77.68125,10,6,0,Active Learners
+U01338,15,Male,3,0.0,0.0,3,0,1,Young Budget Learners
+U01339,35,Male,2,415.51,207.755,1,1,3,Premium Learners
+U01340,32,Female,2,415.51,207.755,1,1,3,Premium Learners
+U01341,29,Male,3,117.68,39.22666666666667,2,1,2,Mature Budget Learners
+U01342,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01343,32,Male,14,1956.72,139.7657142857143,6,8,0,Active Learners
+U01344,25,Female,14,680.3,48.59285714285714,11,3,0,Active Learners
+U01345,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01346,16,Male,15,1390.85,92.72333333333333,9,6,0,Active Learners
+U01347,20,Male,13,820.38,63.106153846153845,9,4,0,Active Learners
+U01348,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01349,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01350,16,Female,13,1088.15,83.70384615384616,9,4,0,Active Learners
+U01351,16,Male,2,0.78,0.39,1,1,1,Young Budget Learners
+U01352,25,Male,13,1319.58,101.50615384615384,7,6,0,Active Learners
+U01353,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01354,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01355,28,Female,13,1449.74,111.51846153846154,8,5,0,Active Learners
+U01356,26,Female,3,89.59,29.863333333333333,2,1,2,Mature Budget Learners
+U01357,28,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U01358,31,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U01359,18,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01360,22,Female,1,119.04,119.04,0,1,1,Young Budget Learners
+U01361,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01362,26,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U01363,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01364,16,Female,13,1734.8,133.44615384615383,8,5,0,Active Learners
+U01365,25,Male,14,1709.25,122.08928571428571,7,7,0,Active Learners
+U01366,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01367,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01368,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01369,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01370,21,Female,3,276.37,92.12333333333333,2,1,1,Young Budget Learners
+U01371,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01372,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01373,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01374,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01375,22,Male,13,1934.77,148.82846153846154,7,6,0,Active Learners
+U01376,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01377,16,Male,4,833.09,208.2725,1,3,3,Premium Learners
+U01378,35,Male,2,472.28,236.14,1,1,3,Premium Learners
+U01379,22,Male,2,299.57,149.785,1,1,1,Young Budget Learners
+U01380,26,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U01381,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01382,22,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01383,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01384,23,Female,3,472.28,157.42666666666665,2,1,3,Premium Learners
+U01385,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01386,16,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01387,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01388,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01389,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01390,33,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01391,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01392,29,Female,3,248.1,82.7,2,1,2,Mature Budget Learners
+U01393,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01394,26,Female,14,680.0699999999999,48.576428571428565,11,3,0,Active Learners
+U01395,31,Male,14,1137.83,81.27357142857143,10,4,0,Active Learners
+U01396,17,Female,3,394.26,131.42,2,1,1,Young Budget Learners
+U01397,28,Male,13,887.1,68.23846153846154,7,6,0,Active Learners
+U01398,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01399,20,Male,16,1648.93,103.058125,9,7,0,Active Learners
+U01400,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01401,19,Female,1,327.99,327.99,0,1,3,Premium Learners
+U01402,19,Female,4,383.34,95.835,2,2,1,Young Budget Learners
+U01403,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01404,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01405,35,Male,12,1034.4099999999999,86.20083333333332,6,6,0,Active Learners
+U01406,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01407,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01408,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01409,31,Male,4,591.3199999999999,147.82999999999998,2,2,2,Mature Budget Learners
+U01410,17,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U01411,21,Male,15,1440.09,96.006,11,4,0,Active Learners
+U01412,16,Male,3,58.1,19.366666666666667,1,2,1,Young Budget Learners
+U01413,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01414,35,Female,16,1200.1,75.00625,9,7,0,Active Learners
+U01415,18,Male,3,1086.1399999999999,362.0466666666666,0,3,3,Premium Learners
+U01416,22,Female,2,326.02,163.01,1,1,3,Premium Learners
+U01417,26,Female,2,346.71,173.355,1,1,3,Premium Learners
+U01418,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01419,34,Female,2,327.99,163.995,1,1,2,Mature Budget Learners
+U01420,34,Female,3,339.69,113.23,0,3,2,Mature Budget Learners
+U01421,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01422,16,Male,2,490.9,245.45,1,1,3,Premium Learners
+U01423,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01424,28,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01425,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01426,24,Male,1,89.59,89.59,0,1,1,Young Budget Learners
+U01427,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01428,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01429,31,Female,15,829.17,55.278,12,3,0,Active Learners
+U01430,19,Female,13,1296.6799999999998,99.74461538461537,8,5,0,Active Learners
+U01431,34,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01432,17,Female,12,2266.34,188.86166666666668,5,7,0,Active Learners
+U01433,16,Female,2,89.59,44.795,1,1,1,Young Budget Learners
+U01434,24,Male,2,90.37,45.185,0,2,1,Young Budget Learners
+U01435,16,Male,13,1478.6599999999999,113.74307692307691,7,6,0,Active Learners
+U01436,34,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01437,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01438,30,Female,4,37.89,9.4725,3,1,2,Mature Budget Learners
+U01439,22,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01440,20,Female,2,394.26,197.13,1,1,3,Premium Learners
+U01441,24,Female,1,327.99,327.99,0,1,3,Premium Learners
+U01442,34,Female,3,559.0999999999999,186.36666666666665,1,2,3,Premium Learners
+U01443,17,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01444,29,Male,2,436.29999999999995,218.14999999999998,0,2,3,Premium Learners
+U01445,29,Male,12,1584.32,132.02666666666667,6,6,0,Active Learners
+U01446,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01447,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01448,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01449,34,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01450,16,Female,11,1039.6299999999999,94.51181818181817,6,5,0,Active Learners
+U01451,17,Male,11,906.41,82.40090909090908,9,2,0,Active Learners
+U01452,23,Male,2,155.57,77.785,0,2,1,Young Budget Learners
+U01453,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01454,18,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01455,22,Female,14,994.88,71.06285714285714,9,5,0,Active Learners
+U01456,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01457,27,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01458,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01459,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01460,32,Female,13,1634.62,125.74,8,5,0,Active Learners
+U01461,16,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01462,27,Male,1,212.39,212.39,0,1,3,Premium Learners
+U01463,30,Female,13,1219.22,93.78615384615385,9,4,0,Active Learners
+U01464,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01465,33,Male,2,394.26,197.13,1,1,3,Premium Learners
+U01466,22,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01467,19,Female,1,487.92,487.92,0,1,3,Premium Learners
+U01468,28,Female,2,299.57,149.785,1,1,2,Mature Budget Learners
+U01469,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01470,28,Male,2,415.51,207.755,1,1,3,Premium Learners
+U01471,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01472,27,Female,12,1086.16,90.51333333333334,8,4,0,Active Learners
+U01473,17,Female,15,2381.73,158.782,6,9,0,Active Learners
+U01474,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01475,20,Male,15,1295.42,86.36133333333333,9,6,0,Active Learners
+U01476,35,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01477,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01478,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01479,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01480,20,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U01481,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01482,17,Male,2,490.9,245.45,1,1,3,Premium Learners
+U01483,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01484,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01485,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01486,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01487,17,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01488,27,Male,12,599.76,49.98,9,3,0,Active Learners
+U01489,27,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01490,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01491,17,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01492,23,Female,4,837.6099999999999,209.40249999999997,2,2,3,Premium Learners
+U01493,18,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01494,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01495,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01496,22,Female,13,1683.07,129.46692307692308,7,6,0,Active Learners
+U01497,35,Female,13,837.6099999999999,64.43153846153845,11,2,0,Active Learners
+U01498,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01499,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01500,15,Male,13,1002.27,77.09769230769231,9,4,0,Active Learners
+U01501,23,Male,1,119.04,119.04,0,1,1,Young Budget Learners
+U01502,28,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U01503,30,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01504,31,Male,1,472.28,472.28,0,1,3,Premium Learners
+U01505,35,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U01506,34,Male,15,1160.56,77.37066666666666,10,5,0,Active Learners
+U01507,18,Female,3,353.43,117.81,1,2,1,Young Budget Learners
+U01508,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01509,15,Female,1,57.32,57.32,0,1,1,Young Budget Learners
+U01510,16,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01511,15,Male,13,957.8900000000001,73.68384615384616,9,4,0,Active Learners
+U01512,19,Male,12,1597.8600000000001,133.155,7,5,0,Active Learners
+U01513,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01514,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01515,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01516,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01517,26,Male,14,1184.67,84.61928571428572,10,4,0,Active Learners
+U01518,21,Male,1,490.9,490.9,0,1,3,Premium Learners
+U01519,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01520,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01521,34,Female,1,327.99,327.99,0,1,3,Premium Learners
+U01522,31,Female,14,461.27,32.94785714285714,11,3,0,Active Learners
+U01523,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01524,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01525,32,Female,2,347.48999999999995,173.74499999999998,0,2,3,Premium Learners
+U01526,20,Male,12,1765.17,147.0975,7,5,0,Active Learners
+U01527,29,Female,1,37.89,37.89,0,1,2,Mature Budget Learners
+U01528,16,Male,14,2194.62,156.75857142857143,6,8,0,Active Learners
+U01529,19,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01530,16,Male,15,544.11,36.274,10,5,0,Active Learners
+U01531,30,Female,14,623.0799999999999,44.505714285714284,12,2,0,Active Learners
+U01532,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01533,16,Female,3,111.18,37.06,1,2,1,Young Budget Learners
+U01534,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01535,20,Male,4,944.3,236.075,1,3,3,Premium Learners
+U01536,33,Female,12,1758.18,146.51500000000001,7,5,0,Active Learners
+U01537,27,Female,3,887.79,295.93,1,2,3,Premium Learners
+U01538,27,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01539,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01540,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01541,29,Female,4,684.17,171.0425,1,3,3,Premium Learners
+U01542,18,Female,1,177.34,177.34,0,1,1,Young Budget Learners
+U01543,25,Female,16,1848.28,115.5175,9,7,0,Active Learners
+U01544,31,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U01545,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01546,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01547,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01548,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01549,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01550,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01551,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01552,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01553,27,Male,15,631.0,42.06666666666667,12,3,0,Active Learners
+U01554,20,Male,4,0.0,0.0,4,0,1,Young Budget Learners
+U01555,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01556,23,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01557,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01558,32,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U01559,19,Male,1,89.59,89.59,0,1,1,Young Budget Learners
+U01560,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01561,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01562,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01563,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01564,28,Female,1,346.71,346.71,0,1,3,Premium Learners
+U01565,32,Male,1,212.39,212.39,0,1,3,Premium Learners
+U01566,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01567,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01568,26,Female,3,415.51,138.50333333333333,2,1,2,Mature Budget Learners
+U01569,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01570,31,Male,2,326.02,163.01,1,1,2,Mature Budget Learners
+U01571,19,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01572,29,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U01573,18,Female,2,487.92,243.96,1,1,3,Premium Learners
+U01574,17,Male,1,346.71,346.71,0,1,3,Premium Learners
+U01575,15,Female,13,1289.19,99.16846153846154,6,7,0,Active Learners
+U01576,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01577,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01578,26,Male,15,1408.0,93.86666666666666,7,8,0,Active Learners
+U01579,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01580,15,Female,2,394.26,197.13,1,1,1,Young Budget Learners
+U01581,30,Male,2,215.23000000000002,107.61500000000001,0,2,2,Mature Budget Learners
+U01582,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01583,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01584,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01585,27,Male,11,891.67,81.06090909090909,7,4,0,Active Learners
+U01586,27,Male,14,1193.63,85.25928571428572,10,4,0,Active Learners
+U01587,27,Male,2,37.89,18.945,1,1,2,Mature Budget Learners
+U01588,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01589,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01590,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01591,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01592,33,Male,4,0.0,0.0,4,0,2,Mature Budget Learners
+U01593,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01594,35,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U01595,15,Male,2,592.85,296.425,0,2,3,Premium Learners
+U01596,22,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01597,21,Female,1,299.57,299.57,0,1,3,Premium Learners
+U01598,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01599,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01600,29,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01601,23,Female,2,346.71,173.355,1,1,3,Premium Learners
+U01602,31,Female,13,871.4,67.03076923076922,10,3,0,Active Learners
+U01603,32,Male,2,89.59,44.795,1,1,2,Mature Budget Learners
+U01604,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01605,18,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U01606,17,Female,1,346.71,346.71,0,1,3,Premium Learners
+U01607,25,Male,1,89.59,89.59,0,1,2,Mature Budget Learners
+U01608,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01609,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01610,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01611,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01612,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01613,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01614,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01615,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01616,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01617,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01618,15,Female,13,898.9499999999999,69.14999999999999,8,5,0,Active Learners
+U01619,20,Female,1,490.9,490.9,0,1,3,Premium Learners
+U01620,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01621,16,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01622,15,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U01623,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01624,34,Female,4,809.56,202.39,1,3,3,Premium Learners
+U01625,33,Female,3,394.26,131.42,2,1,2,Mature Budget Learners
+U01626,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01627,23,Female,13,732.86,56.37384615384615,9,4,0,Active Learners
+U01628,26,Male,14,1576.41,112.60071428571429,8,6,0,Active Learners
+U01629,28,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U01630,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01631,18,Female,2,394.26,197.13,1,1,3,Premium Learners
+U01632,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01633,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01634,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01635,18,Female,14,743.14,53.08142857142857,10,4,0,Active Learners
+U01636,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01637,30,Male,13,1567.34,120.56461538461538,7,6,0,Active Learners
+U01638,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01639,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01640,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01641,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01642,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01643,25,Male,1,89.59,89.59,0,1,2,Mature Budget Learners
+U01644,23,Male,3,487.92,162.64000000000001,2,1,3,Premium Learners
+U01645,19,Male,3,0.78,0.26,2,1,1,Young Budget Learners
+U01646,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01647,17,Female,13,1297.69,99.8223076923077,10,3,0,Active Learners
+U01648,22,Female,4,118.46000000000001,29.615000000000002,2,2,1,Young Budget Learners
+U01649,35,Male,13,2151.13,165.47153846153847,7,6,0,Active Learners
+U01650,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01651,25,Female,1,212.39,212.39,0,1,3,Premium Learners
+U01652,35,Male,2,327.99,163.995,1,1,2,Mature Budget Learners
+U01653,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01654,22,Female,15,2711.54,180.76933333333332,7,8,0,Active Learners
+U01655,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01656,27,Male,12,918.87,76.5725,9,3,0,Active Learners
+U01657,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01658,31,Female,1,177.34,177.34,0,1,2,Mature Budget Learners
+U01659,27,Female,3,540.38,180.12666666666667,1,2,3,Premium Learners
+U01660,25,Female,2,95.21000000000001,47.605000000000004,0,2,2,Mature Budget Learners
+U01661,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01662,28,Male,15,2154.37,143.62466666666666,8,7,0,Active Learners
+U01663,28,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01664,23,Female,2,415.51,207.755,1,1,3,Premium Learners
+U01665,34,Female,4,0.0,0.0,4,0,2,Mature Budget Learners
+U01666,28,Female,14,589.19,42.085,10,4,0,Active Learners
+U01667,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01668,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01669,30,Female,2,53.86,26.93,1,1,2,Mature Budget Learners
+U01670,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01671,25,Male,15,839.93,55.99533333333333,10,5,0,Active Learners
+U01672,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01673,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01674,27,Female,14,1224.07,87.43357142857143,10,4,0,Active Learners
+U01675,17,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01676,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01677,22,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01678,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01679,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01680,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01681,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01682,21,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01683,19,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01684,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01685,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01686,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01687,23,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01688,28,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01689,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01690,27,Male,4,0.0,0.0,4,0,2,Mature Budget Learners
+U01691,22,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U01692,26,Male,12,1372.26,114.355,7,5,0,Active Learners
+U01693,21,Male,2,276.37,138.185,1,1,1,Young Budget Learners
+U01694,35,Male,1,342.61,342.61,0,1,3,Premium Learners
+U01695,32,Male,13,1458.16,112.16615384615385,7,6,0,Active Learners
+U01696,31,Female,2,327.99,163.995,1,1,2,Mature Budget Learners
+U01697,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01698,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01699,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01700,25,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01701,22,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U01702,21,Female,14,957.02,68.35857142857142,10,4,0,Active Learners
+U01703,21,Male,3,487.92,162.64000000000001,2,1,3,Premium Learners
+U01704,30,Female,2,89.59,44.795,1,1,2,Mature Budget Learners
+U01705,28,Male,1,472.28,472.28,0,1,3,Premium Learners
+U01706,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01707,32,Male,3,119.04,39.68,2,1,2,Mature Budget Learners
+U01708,22,Male,14,1615.22,115.37285714285714,7,7,0,Active Learners
+U01709,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01710,32,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01711,15,Female,1,53.86,53.86,0,1,1,Young Budget Learners
+U01712,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01713,15,Male,4,451.58,112.895,2,2,1,Young Budget Learners
+U01714,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01715,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01716,22,Female,1,57.32,57.32,0,1,1,Young Budget Learners
+U01717,20,Male,1,299.57,299.57,0,1,3,Premium Learners
+U01718,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01719,32,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U01720,21,Female,15,1655.97,110.398,9,6,0,Active Learners
+U01721,15,Female,10,810.29,81.029,6,4,0,Active Learners
+U01722,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01723,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01724,17,Male,16,1227.77,76.735625,13,3,0,Active Learners
+U01725,33,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01726,32,Female,13,1008.6800000000001,77.59076923076924,7,6,0,Active Learners
+U01727,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01728,33,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01729,29,Female,15,2400.05,160.00333333333336,7,8,0,Active Learners
+U01730,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01731,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01732,17,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01733,20,Female,4,575.94,143.985,2,2,3,Premium Learners
+U01734,29,Male,3,445.06,148.35333333333332,1,2,3,Premium Learners
+U01735,29,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U01736,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01737,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01738,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01739,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01740,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01741,30,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01742,30,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01743,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01744,22,Male,4,665.26,166.315,2,2,3,Premium Learners
+U01745,21,Female,13,1622.6399999999999,124.81846153846153,7,6,0,Active Learners
+U01746,24,Male,14,1607.25,114.80357142857143,8,6,0,Active Learners
+U01747,19,Female,4,177.34,44.335,3,1,1,Young Budget Learners
+U01748,22,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01749,31,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01750,24,Male,4,627.6600000000001,156.91500000000002,2,2,3,Premium Learners
+U01751,25,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U01752,34,Female,4,301.98,75.495,2,2,2,Mature Budget Learners
+U01753,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01754,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01755,26,Female,1,285.05,285.05,0,1,3,Premium Learners
+U01756,21,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01757,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01758,16,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01759,21,Male,1,276.37,276.37,0,1,3,Premium Learners
+U01760,19,Male,1,490.9,490.9,0,1,3,Premium Learners
+U01761,31,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01762,33,Male,15,1427.04,95.136,9,6,0,Active Learners
+U01763,24,Male,1,248.1,248.1,0,1,3,Premium Learners
+U01764,30,Male,2,285.05,142.525,1,1,2,Mature Budget Learners
+U01765,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01766,33,Female,3,623.0799999999999,207.6933333333333,1,2,3,Premium Learners
+U01767,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01768,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01769,15,Male,4,53.86,13.465,3,1,1,Young Budget Learners
+U01770,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01771,21,Male,3,347.48999999999995,115.82999999999998,1,2,1,Young Budget Learners
+U01772,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01773,17,Male,16,2596.54,162.28375,6,10,0,Active Learners
+U01774,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01775,31,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01776,30,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01777,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01778,24,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01779,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01780,27,Male,1,346.71,346.71,0,1,3,Premium Learners
+U01781,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01782,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01783,28,Male,3,57.32,19.106666666666666,2,1,2,Mature Budget Learners
+U01784,32,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U01785,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01786,25,Female,13,1539.78,118.44461538461539,7,6,0,Active Learners
+U01787,30,Female,2,266.93,133.465,0,2,2,Mature Budget Learners
+U01788,15,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U01789,33,Female,15,1442.1299999999999,96.142,9,6,0,Active Learners
+U01790,25,Male,1,299.57,299.57,0,1,3,Premium Learners
+U01791,31,Female,2,53.86,26.93,1,1,2,Mature Budget Learners
+U01792,15,Male,1,53.86,53.86,0,1,1,Young Budget Learners
+U01793,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01794,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01795,15,Female,13,1145.56,88.11999999999999,9,4,0,Active Learners
+U01796,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01797,33,Male,1,490.9,490.9,0,1,3,Premium Learners
+U01798,18,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01799,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01800,25,Female,2,248.1,124.05,1,1,2,Mature Budget Learners
+U01801,20,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01802,15,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01803,27,Female,3,342.61,114.20333333333333,2,1,2,Mature Budget Learners
+U01804,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01805,21,Male,15,431.96000000000004,28.797333333333334,12,3,0,Active Learners
+U01806,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01807,31,Male,2,490.9,245.45,1,1,3,Premium Learners
+U01808,15,Male,3,684.67,228.22333333333333,1,2,3,Premium Learners
+U01809,24,Female,13,1427.78,109.82923076923076,8,5,0,Active Learners
+U01810,15,Female,15,2242.06,149.47066666666666,8,7,0,Active Learners
+U01811,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01812,17,Male,15,798.53,53.23533333333333,10,5,0,Active Learners
+U01813,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01814,17,Female,3,472.28,157.42666666666665,2,1,1,Young Budget Learners
+U01815,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01816,21,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01817,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01818,15,Male,2,53.86,26.93,1,1,1,Young Budget Learners
+U01819,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01820,24,Male,15,2407.56,160.504,8,7,0,Active Learners
+U01821,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01822,22,Male,15,447.03000000000003,29.802000000000003,13,2,0,Active Learners
+U01823,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01824,20,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01825,25,Male,14,758.12,54.151428571428575,12,2,0,Active Learners
+U01826,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01827,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01828,21,Male,1,177.34,177.34,0,1,3,Premium Learners
+U01829,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01830,15,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U01831,34,Female,1,472.28,472.28,0,1,3,Premium Learners
+U01832,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01833,16,Male,2,487.92,243.96,1,1,3,Premium Learners
+U01834,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01835,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01836,32,Female,1,299.57,299.57,0,1,3,Premium Learners
+U01837,24,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01838,24,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01839,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01840,35,Female,14,460.83000000000004,32.916428571428575,10,4,0,Active Learners
+U01841,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01842,33,Female,13,1169.28,89.94461538461539,8,5,0,Active Learners
+U01843,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01844,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01845,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01846,21,Female,2,117.68,58.84,1,1,1,Young Budget Learners
+U01847,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01848,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01849,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01850,29,Female,3,418.61,139.53666666666666,1,2,2,Mature Budget Learners
+U01851,20,Male,4,668.63,167.1575,2,2,3,Premium Learners
+U01852,19,Female,4,513.3,128.325,2,2,1,Young Budget Learners
+U01853,31,Male,1,89.59,89.59,0,1,2,Mature Budget Learners
+U01854,16,Male,13,1160.54,89.27230769230769,6,7,0,Active Learners
+U01855,15,Female,1,53.86,53.86,0,1,1,Young Budget Learners
+U01856,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01857,27,Female,2,53.86,26.93,1,1,2,Mature Budget Learners
+U01858,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01859,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01860,19,Male,3,487.92,162.64000000000001,2,1,1,Young Budget Learners
+U01861,28,Female,2,95.21000000000001,47.605000000000004,0,2,2,Mature Budget Learners
+U01862,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01863,26,Male,1,342.61,342.61,0,1,3,Premium Learners
+U01864,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01865,18,Male,4,0.0,0.0,4,0,1,Young Budget Learners
+U01866,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01867,24,Female,13,892.1,68.62307692307692,9,4,0,Active Learners
+U01868,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01869,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01870,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01871,21,Male,14,916.53,65.46642857142857,10,4,0,Active Learners
+U01872,28,Female,14,2084.41,148.88642857142855,8,6,0,Active Learners
+U01873,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01874,15,Female,1,415.51,415.51,0,1,3,Premium Learners
+U01875,30,Male,1,285.05,285.05,0,1,3,Premium Learners
+U01876,17,Male,14,971.8199999999999,69.41571428571429,10,4,0,Active Learners
+U01877,19,Male,12,1219.46,101.62166666666667,8,4,0,Active Learners
+U01878,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01879,32,Female,15,2367.91,157.86066666666665,6,9,0,Active Learners
+U01880,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01881,30,Male,1,346.71,346.71,0,1,3,Premium Learners
+U01882,30,Female,3,95.21000000000001,31.736666666666668,1,2,2,Mature Budget Learners
+U01883,30,Female,1,490.9,490.9,0,1,3,Premium Learners
+U01884,20,Male,1,346.71,346.71,0,1,3,Premium Learners
+U01885,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01886,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01887,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01888,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01889,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01890,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01891,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01892,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01893,23,Female,12,1298.19,108.1825,7,5,0,Active Learners
+U01894,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01895,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01896,32,Female,12,1720.4099999999999,143.36749999999998,7,5,0,Active Learners
+U01897,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01898,26,Male,1,117.68,117.68,0,1,2,Mature Budget Learners
+U01899,25,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01900,19,Male,11,1307.56,118.8690909090909,6,5,0,Active Learners
+U01901,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01902,30,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U01903,17,Female,13,1334.7,102.66923076923078,7,6,0,Active Learners
+U01904,17,Male,1,487.92,487.92,0,1,3,Premium Learners
+U01905,24,Female,2,490.9,245.45,1,1,3,Premium Learners
+U01906,19,Male,15,1395.69,93.046,10,5,0,Active Learners
+U01907,15,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U01908,19,Male,12,888.6700000000001,74.05583333333334,8,4,0,Active Learners
+U01909,25,Male,3,37.89,12.63,2,1,2,Mature Budget Learners
+U01910,28,Male,1,177.34,177.34,0,1,3,Premium Learners
+U01911,22,Male,1,299.57,299.57,0,1,3,Premium Learners
+U01912,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01913,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01914,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01915,34,Female,2,453.4,226.7,0,2,3,Premium Learners
+U01916,29,Male,1,117.68,117.68,0,1,2,Mature Budget Learners
+U01917,18,Female,15,1159.54,77.30266666666667,9,6,0,Active Learners
+U01918,23,Male,14,979.12,69.93714285714286,10,4,0,Active Learners
+U01919,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01920,33,Male,13,1627.8600000000001,125.22000000000001,7,6,0,Active Learners
+U01921,24,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01922,21,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01923,19,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U01924,20,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U01925,33,Male,1,299.57,299.57,0,1,3,Premium Learners
+U01926,26,Female,13,1189.53,91.5023076923077,9,4,0,Active Learners
+U01927,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01928,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01929,19,Male,14,1057.52,75.53714285714285,9,5,0,Active Learners
+U01930,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01931,23,Female,11,1270.8,115.52727272727272,6,5,0,Active Learners
+U01932,25,Male,1,415.51,415.51,0,1,3,Premium Learners
+U01933,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01934,22,Male,14,1737.54,124.11,7,7,0,Active Learners
+U01935,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01936,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01937,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01938,33,Female,2,490.9,245.45,1,1,3,Premium Learners
+U01939,35,Male,4,418.61,104.6525,2,2,2,Mature Budget Learners
+U01940,16,Female,2,276.37,138.185,1,1,1,Young Budget Learners
+U01941,26,Female,1,89.59,89.59,0,1,2,Mature Budget Learners
+U01942,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01943,17,Male,14,1499.75,107.125,8,6,0,Active Learners
+U01944,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01945,29,Female,1,342.61,342.61,0,1,3,Premium Learners
+U01946,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01947,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01948,33,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01949,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01950,29,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U01951,19,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U01952,15,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01953,19,Male,15,1263.45,84.23,10,5,0,Active Learners
+U01954,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01955,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01956,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01957,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01958,16,Male,12,1580.86,131.73833333333332,5,7,0,Active Learners
+U01959,26,Female,12,1347.93,112.3275,8,4,0,Active Learners
+U01960,19,Female,1,326.02,326.02,0,1,3,Premium Learners
+U01961,30,Male,14,914.14,65.29571428571428,7,7,0,Active Learners
+U01962,19,Male,11,1558.3899999999999,141.67181818181817,7,4,0,Active Learners
+U01963,30,Male,1,327.99,327.99,0,1,3,Premium Learners
+U01964,32,Male,4,276.37,69.0925,3,1,2,Mature Budget Learners
+U01965,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01966,25,Female,4,576.09,144.0225,2,2,3,Premium Learners
+U01967,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01968,30,Female,2,415.51,207.755,1,1,3,Premium Learners
+U01969,26,Male,1,248.1,248.1,0,1,3,Premium Learners
+U01970,16,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U01971,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01972,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01973,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01974,31,Female,2,490.9,245.45,1,1,3,Premium Learners
+U01975,29,Male,1,394.26,394.26,0,1,3,Premium Learners
+U01976,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U01977,32,Male,2,89.59,44.795,1,1,2,Mature Budget Learners
+U01978,26,Male,1,89.59,89.59,0,1,2,Mature Budget Learners
+U01979,25,Female,12,1259.32,104.94333333333333,8,4,0,Active Learners
+U01980,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01981,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01982,35,Female,1,276.37,276.37,0,1,3,Premium Learners
+U01983,29,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U01984,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01985,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U01986,29,Female,1,346.71,346.71,0,1,3,Premium Learners
+U01987,15,Male,13,1332.16,102.47384615384615,8,5,0,Active Learners
+U01988,17,Female,1,490.9,490.9,0,1,3,Premium Learners
+U01989,26,Female,13,822.52,63.27076923076923,9,4,0,Active Learners
+U01990,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U01991,16,Female,3,363.90999999999997,121.30333333333333,1,2,1,Young Budget Learners
+U01992,18,Male,2,346.71,173.355,1,1,1,Young Budget Learners
+U01993,23,Female,14,1263.01,90.215,10,4,0,Active Learners
+U01994,20,Female,11,1198.07,108.91545454545454,6,5,0,Active Learners
+U01995,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U01996,29,Female,1,394.26,394.26,0,1,3,Premium Learners
+U01997,16,Male,1,346.71,346.71,0,1,3,Premium Learners
+U01998,23,Male,15,1587.13,105.80866666666667,9,6,0,Active Learners
+U01999,17,Female,2,906.41,453.205,0,2,3,Premium Learners
+U02000,32,Male,2,57.32,28.66,1,1,2,Mature Budget Learners
+U02001,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02002,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02003,31,Male,4,490.9,122.725,3,1,2,Mature Budget Learners
+U02004,27,Male,1,342.61,342.61,0,1,3,Premium Learners
+U02005,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02006,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02007,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02008,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02009,34,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02010,31,Male,14,1880.52,134.32285714285715,7,7,0,Active Learners
+U02011,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02012,17,Female,1,37.89,37.89,0,1,1,Young Budget Learners
+U02013,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02014,23,Female,3,54.64,18.213333333333335,1,2,1,Young Budget Learners
+U02015,30,Male,14,1209.15,86.36785714285715,11,3,0,Active Learners
+U02016,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02017,22,Female,2,53.86,26.93,1,1,1,Young Budget Learners
+U02018,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02019,25,Female,3,269.71,89.90333333333332,1,2,2,Mature Budget Learners
+U02020,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02021,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02022,27,Female,11,958.29,87.11727272727272,7,4,0,Active Learners
+U02023,31,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02024,24,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02025,21,Male,1,276.37,276.37,0,1,3,Premium Learners
+U02026,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02027,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02028,35,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02029,28,Male,1,342.61,342.61,0,1,3,Premium Learners
+U02030,28,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U02031,20,Male,2,119.04,59.52,1,1,1,Young Budget Learners
+U02032,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02033,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02034,31,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U02035,32,Male,15,1531.93,102.12866666666667,10,5,0,Active Learners
+U02036,26,Male,2,89.59,44.795,1,1,2,Mature Budget Learners
+U02037,18,Female,2,327.99,163.995,1,1,1,Young Budget Learners
+U02038,32,Female,11,519.95,47.26818181818182,9,2,0,Active Learners
+U02039,29,Male,13,1893.39,145.64538461538461,6,7,0,Active Learners
+U02040,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02041,34,Male,3,37.89,12.63,2,1,2,Mature Budget Learners
+U02042,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02043,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02044,24,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02045,28,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U02046,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02047,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02048,19,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U02049,22,Male,1,248.1,248.1,0,1,3,Premium Learners
+U02050,28,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02051,31,Female,1,342.61,342.61,0,1,3,Premium Learners
+U02052,21,Male,2,772.97,386.485,0,2,3,Premium Learners
+U02053,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02054,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02055,33,Female,14,1958.82,139.91571428571427,9,5,0,Active Learners
+U02056,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02057,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02058,16,Male,13,1253.57,96.42846153846153,9,4,0,Active Learners
+U02059,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02060,31,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02061,25,Female,1,117.68,117.68,0,1,2,Mature Budget Learners
+U02062,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02063,26,Male,2,37.89,18.945,1,1,2,Mature Budget Learners
+U02064,35,Male,15,2068.0,137.86666666666667,8,7,0,Active Learners
+U02065,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02066,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02067,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02068,15,Male,13,1233.26,94.86615384615385,8,5,0,Active Learners
+U02069,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02070,31,Female,1,342.61,342.61,0,1,3,Premium Learners
+U02071,24,Male,13,906.51,69.73153846153846,10,3,0,Active Learners
+U02072,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02073,19,Female,2,37.89,18.945,1,1,1,Young Budget Learners
+U02074,27,Female,14,1691.76,120.84,6,8,0,Active Learners
+U02075,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02076,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02077,24,Male,14,856.78,61.19857142857143,11,3,0,Active Learners
+U02078,34,Female,2,342.37,171.185,0,2,2,Mature Budget Learners
+U02079,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02080,33,Male,2,833.51,416.755,0,2,3,Premium Learners
+U02081,19,Female,2,119.04,59.52,1,1,1,Young Budget Learners
+U02082,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02083,27,Female,2,487.92,243.96,1,1,3,Premium Learners
+U02084,21,Female,3,0.78,0.26,2,1,1,Young Budget Learners
+U02085,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02086,30,Male,2,342.61,171.305,1,1,2,Mature Budget Learners
+U02087,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02088,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02089,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02090,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02091,27,Male,3,37.89,12.63,2,1,2,Mature Budget Learners
+U02092,25,Female,1,89.59,89.59,0,1,2,Mature Budget Learners
+U02093,18,Male,2,248.1,124.05,1,1,1,Young Budget Learners
+U02094,24,Female,11,394.26,35.841818181818184,10,1,0,Active Learners
+U02095,32,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U02096,31,Male,13,815.44,62.72615384615385,10,3,0,Active Learners
+U02097,15,Female,2,327.99,163.995,1,1,1,Young Budget Learners
+U02098,25,Male,13,1137.72,87.51692307692308,8,5,0,Active Learners
+U02099,21,Female,1,394.26,394.26,0,1,3,Premium Learners
+U02100,15,Female,1,248.1,248.1,0,1,3,Premium Learners
+U02101,27,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U02102,20,Female,3,0.0,0.0,3,0,1,Young Budget Learners
+U02103,33,Male,3,472.28,157.42666666666665,2,1,2,Mature Budget Learners
+U02104,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02105,32,Female,1,394.26,394.26,0,1,3,Premium Learners
+U02106,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02107,31,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02108,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02109,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02110,25,Male,1,276.37,276.37,0,1,3,Premium Learners
+U02111,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02112,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02113,28,Female,2,327.99,163.995,1,1,3,Premium Learners
+U02114,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02115,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02116,32,Female,1,342.61,342.61,0,1,3,Premium Learners
+U02117,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02118,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02119,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02120,19,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U02121,16,Female,1,415.51,415.51,0,1,3,Premium Learners
+U02122,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02123,32,Male,2,415.51,207.755,1,1,3,Premium Learners
+U02124,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02125,31,Female,13,1813.93,139.53307692307692,6,7,0,Active Learners
+U02126,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02127,21,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02128,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02129,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02130,19,Male,1,212.39,212.39,0,1,3,Premium Learners
+U02131,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02132,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02133,21,Male,2,0.78,0.39,1,1,1,Young Budget Learners
+U02134,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02135,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02136,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02137,30,Male,1,285.05,285.05,0,1,3,Premium Learners
+U02138,19,Female,2,490.9,245.45,1,1,3,Premium Learners
+U02139,23,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U02140,21,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02141,17,Male,2,276.37,138.185,1,1,1,Young Budget Learners
+U02142,26,Female,4,212.39,53.0975,3,1,2,Mature Budget Learners
+U02143,24,Male,3,155.57,51.85666666666666,1,2,1,Young Budget Learners
+U02144,15,Male,14,1768.1100000000001,126.29357142857144,8,6,0,Active Learners
+U02145,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02146,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02147,33,Male,15,1788.0,119.2,7,8,0,Active Learners
+U02148,31,Female,1,346.71,346.71,0,1,3,Premium Learners
+U02149,21,Female,15,1208.6599999999999,80.57733333333333,9,6,0,Active Learners
+U02150,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02151,18,Female,13,2232.52,171.7323076923077,5,8,0,Active Learners
+U02152,35,Female,13,2323.13,178.7023076923077,7,6,0,Active Learners
+U02153,18,Female,13,1672.28,128.63692307692307,7,6,0,Active Learners
+U02154,16,Male,3,837.6099999999999,279.2033333333333,1,2,3,Premium Learners
+U02155,16,Female,14,623.14,44.51,10,4,0,Active Learners
+U02156,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02157,29,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02158,17,Female,4,748.65,187.1625,2,2,3,Premium Learners
+U02159,29,Female,2,327.99,163.995,1,1,2,Mature Budget Learners
+U02160,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02161,23,Female,14,822.39,58.74214285714286,10,4,0,Active Learners
+U02162,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02163,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02164,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02165,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02166,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02167,25,Female,3,342.61,114.20333333333333,2,1,2,Mature Budget Learners
+U02168,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02169,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02170,24,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02171,31,Male,2,57.32,28.66,1,1,2,Mature Budget Learners
+U02172,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02173,22,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02174,17,Female,14,1787.88,127.7057142857143,7,7,0,Active Learners
+U02175,15,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02176,23,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U02177,35,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02178,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02179,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02180,31,Female,4,0.0,0.0,4,0,2,Mature Budget Learners
+U02181,27,Female,2,342.61,171.305,1,1,3,Premium Learners
+U02182,29,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02183,19,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U02184,20,Female,2,177.34,88.67,1,1,1,Young Budget Learners
+U02185,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02186,29,Male,4,363.90999999999997,90.97749999999999,2,2,2,Mature Budget Learners
+U02187,21,Male,2,57.32,28.66,1,1,1,Young Budget Learners
+U02188,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02189,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02190,19,Male,4,453.4,113.35,2,2,1,Young Budget Learners
+U02191,24,Male,4,37.89,9.4725,3,1,1,Young Budget Learners
+U02192,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02193,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02194,18,Male,2,790.47,395.235,0,2,3,Premium Learners
+U02195,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02196,31,Female,1,248.1,248.1,0,1,3,Premium Learners
+U02197,24,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02198,17,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02199,27,Male,12,841.2900000000001,70.1075,7,5,0,Active Learners
+U02200,23,Male,2,618.98,309.49,0,2,3,Premium Learners
+U02201,20,Male,1,326.02,326.02,0,1,3,Premium Learners
+U02202,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02203,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02204,16,Female,1,327.99,327.99,0,1,3,Premium Learners
+U02205,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02206,31,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02207,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02208,30,Male,2,327.99,163.995,1,1,2,Mature Budget Learners
+U02209,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02210,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02211,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02212,33,Male,15,1164.95,77.66333333333334,11,4,0,Active Learners
+U02213,17,Male,1,342.61,342.61,0,1,3,Premium Learners
+U02214,20,Female,4,322.94,80.735,2,2,1,Young Budget Learners
+U02215,32,Male,11,595.5899999999999,54.144545454545444,8,3,0,Active Learners
+U02216,26,Female,2,89.59,44.795,1,1,2,Mature Budget Learners
+U02217,21,Male,14,722.87,51.63357142857143,10,4,0,Active Learners
+U02218,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02219,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02220,30,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02221,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02222,23,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02223,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02224,18,Female,13,772.15,59.396153846153844,10,3,0,Active Learners
+U02225,33,Female,2,119.04,59.52,1,1,2,Mature Budget Learners
+U02226,20,Female,2,490.9,245.45,1,1,3,Premium Learners
+U02227,21,Female,1,394.26,394.26,0,1,3,Premium Learners
+U02228,19,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02229,34,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02230,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02231,20,Male,13,817.99,62.92230769230769,10,3,0,Active Learners
+U02232,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02233,28,Male,2,299.57,149.785,1,1,2,Mature Budget Learners
+U02234,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02235,15,Female,2,337.46,168.73,0,2,1,Young Budget Learners
+U02236,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02237,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02238,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02239,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02240,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02241,29,Male,2,301.96,150.98,0,2,3,Premium Learners
+U02242,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02243,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02244,34,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U02245,22,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02246,15,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U02247,15,Female,1,212.39,212.39,0,1,1,Young Budget Learners
+U02248,29,Male,14,1251.85,89.41785714285713,10,4,0,Active Learners
+U02249,25,Female,2,117.68,58.84,1,1,2,Mature Budget Learners
+U02250,19,Female,13,1422.4,109.41538461538462,7,6,0,Active Learners
+U02251,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02252,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02253,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02254,17,Female,15,860.5699999999999,57.37133333333333,12,3,0,Active Learners
+U02255,18,Female,2,89.59,44.795,1,1,1,Young Budget Learners
+U02256,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02257,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02258,21,Male,16,1617.15,101.071875,10,6,0,Active Learners
+U02259,32,Female,2,119.04,59.52,1,1,2,Mature Budget Learners
+U02260,16,Female,1,346.71,346.71,0,1,3,Premium Learners
+U02261,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02262,31,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02263,29,Female,1,346.71,346.71,0,1,3,Premium Learners
+U02264,28,Female,2,415.51,207.755,1,1,3,Premium Learners
+U02265,33,Male,2,394.26,197.13,1,1,3,Premium Learners
+U02266,21,Male,1,490.9,490.9,0,1,3,Premium Learners
+U02267,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02268,29,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02269,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02270,21,Male,3,487.92,162.64000000000001,2,1,3,Premium Learners
+U02271,20,Male,2,57.32,28.66,1,1,1,Young Budget Learners
+U02272,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02273,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02274,16,Male,2,177.34,88.67,1,1,1,Young Budget Learners
+U02275,23,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02276,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02277,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02278,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02279,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02280,26,Female,2,415.51,207.755,1,1,3,Premium Learners
+U02281,34,Male,1,276.37,276.37,0,1,3,Premium Learners
+U02282,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02283,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02284,28,Male,13,1127.8899999999999,86.76076923076923,8,5,0,Active Learners
+U02285,28,Female,2,177.34,88.67,1,1,2,Mature Budget Learners
+U02286,32,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02287,22,Male,1,212.39,212.39,0,1,3,Premium Learners
+U02288,32,Female,15,1437.73,95.84866666666667,10,5,0,Active Learners
+U02289,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02290,25,Male,15,1052.32,70.15466666666666,12,3,0,Active Learners
+U02291,31,Female,2,57.32,28.66,1,1,2,Mature Budget Learners
+U02292,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02293,30,Female,1,487.92,487.92,0,1,3,Premium Learners
+U02294,26,Male,1,53.86,53.86,0,1,2,Mature Budget Learners
+U02295,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02296,27,Female,1,342.61,342.61,0,1,3,Premium Learners
+U02297,28,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02298,22,Female,1,119.04,119.04,0,1,1,Young Budget Learners
+U02299,35,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02300,35,Male,15,1511.0,100.73333333333333,9,6,0,Active Learners
+U02301,18,Female,13,547.67,42.128461538461536,11,2,0,Active Learners
+U02302,30,Male,2,285.05,142.525,1,1,2,Mature Budget Learners
+U02303,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02304,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02305,19,Female,1,342.61,342.61,0,1,3,Premium Learners
+U02306,18,Female,13,1824.4,140.33846153846156,6,7,0,Active Learners
+U02307,22,Male,1,248.1,248.1,0,1,3,Premium Learners
+U02308,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02309,23,Female,3,95.21000000000001,31.736666666666668,1,2,1,Young Budget Learners
+U02310,15,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U02311,23,Female,3,117.68,39.22666666666667,2,1,1,Young Budget Learners
+U02312,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02313,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02314,29,Male,1,177.34,177.34,0,1,3,Premium Learners
+U02315,34,Male,14,888.7900000000001,63.48500000000001,9,5,0,Active Learners
+U02316,31,Female,2,415.61,207.805,0,2,3,Premium Learners
+U02317,18,Male,2,57.32,28.66,1,1,1,Young Budget Learners
+U02318,24,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02319,24,Female,1,248.1,248.1,0,1,3,Premium Learners
+U02320,17,Male,3,212.39,70.79666666666667,2,1,1,Young Budget Learners
+U02321,26,Female,2,589.96,294.98,0,2,3,Premium Learners
+U02322,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02323,29,Female,1,37.89,37.89,0,1,2,Mature Budget Learners
+U02324,34,Female,3,326.02,108.67333333333333,2,1,2,Mature Budget Learners
+U02325,15,Male,1,177.34,177.34,0,1,1,Young Budget Learners
+U02326,32,Male,2,580.49,290.245,0,2,3,Premium Learners
+U02327,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02328,22,Female,3,415.51,138.50333333333333,2,1,1,Young Budget Learners
+U02329,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02330,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02331,25,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02332,23,Male,2,277.15,138.575,0,2,3,Premium Learners
+U02333,32,Female,3,415.51,138.50333333333333,2,1,2,Mature Budget Learners
+U02334,23,Female,2,0.78,0.39,1,1,1,Young Budget Learners
+U02335,25,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U02336,17,Female,14,1228.1100000000001,87.72214285714287,7,7,0,Active Learners
+U02337,18,Female,13,1676.03,128.92538461538462,8,5,0,Active Learners
+U02338,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02339,33,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02340,20,Male,2,37.89,18.945,1,1,1,Young Budget Learners
+U02341,17,Male,13,957.45,73.65,8,5,0,Active Learners
+U02342,21,Male,2,89.59,44.795,1,1,1,Young Budget Learners
+U02343,29,Male,4,559.88,139.97,1,3,3,Premium Learners
+U02344,26,Male,14,1335.99,95.42785714285715,9,5,0,Active Learners
+U02345,31,Male,13,1047.8,80.6,9,4,0,Active Learners
+U02346,34,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02347,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02348,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02349,27,Male,14,1028.3,73.45,11,3,0,Active Learners
+U02350,31,Female,2,295.02,147.51,0,2,2,Mature Budget Learners
+U02351,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02352,30,Female,3,299.57,99.85666666666667,2,1,2,Mature Budget Learners
+U02353,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02354,29,Female,1,487.92,487.92,0,1,3,Premium Learners
+U02355,32,Female,1,119.04,119.04,0,1,2,Mature Budget Learners
+U02356,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02357,28,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02358,22,Male,4,1066.84,266.71,1,3,3,Premium Learners
+U02359,32,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02360,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02361,26,Female,2,327.99,163.995,1,1,3,Premium Learners
+U02362,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02363,15,Male,1,487.92,487.92,0,1,3,Premium Learners
+U02364,29,Female,1,299.57,299.57,0,1,3,Premium Learners
+U02365,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02366,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02367,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02368,31,Male,4,451.37,112.8425,1,3,2,Mature Budget Learners
+U02369,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02370,24,Male,14,1092.76,78.05428571428571,7,7,0,Active Learners
+U02371,34,Female,12,1569.7,130.80833333333334,6,6,0,Active Learners
+U02372,35,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02373,22,Male,2,487.92,243.96,1,1,3,Premium Learners
+U02374,22,Male,3,0.78,0.26,2,1,1,Young Budget Learners
+U02375,33,Female,1,276.37,276.37,0,1,3,Premium Learners
+U02376,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02377,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02378,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02379,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02380,24,Female,3,720.28,240.09333333333333,1,2,3,Premium Learners
+U02381,31,Female,1,415.51,415.51,0,1,3,Premium Learners
+U02382,32,Male,1,490.9,490.9,0,1,3,Premium Learners
+U02383,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02384,22,Male,3,119.04,39.68,2,1,1,Young Budget Learners
+U02385,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02386,35,Male,4,299.57,74.8925,3,1,2,Mature Budget Learners
+U02387,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02388,23,Male,1,346.71,346.71,0,1,3,Premium Learners
+U02389,33,Male,2,177.34,88.67,1,1,2,Mature Budget Learners
+U02390,28,Female,2,472.28,236.14,1,1,3,Premium Learners
+U02391,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02392,21,Male,2,212.39,106.195,1,1,1,Young Budget Learners
+U02393,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02394,35,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02395,32,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02396,16,Female,1,212.39,212.39,0,1,3,Premium Learners
+U02397,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02398,26,Female,2,248.88,124.44,0,2,2,Mature Budget Learners
+U02399,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02400,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02401,28,Male,1,490.9,490.9,0,1,3,Premium Learners
+U02402,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02403,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02404,28,Male,2,53.86,26.93,1,1,2,Mature Budget Learners
+U02405,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02406,23,Female,2,314.26,157.13,0,2,3,Premium Learners
+U02407,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02408,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02409,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02410,18,Male,12,1444.1200000000001,120.34333333333335,7,5,0,Active Learners
+U02411,31,Female,1,37.89,37.89,0,1,2,Mature Budget Learners
+U02412,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02413,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02414,21,Male,3,472.28,157.42666666666665,2,1,1,Young Budget Learners
+U02415,33,Male,11,1568.1699999999998,142.56090909090906,4,7,0,Active Learners
+U02416,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02417,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02418,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02419,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02420,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02421,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02422,21,Female,1,57.32,57.32,0,1,1,Young Budget Learners
+U02423,32,Female,2,445.67,222.835,0,2,3,Premium Learners
+U02424,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02425,24,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02426,19,Female,1,299.57,299.57,0,1,3,Premium Learners
+U02427,31,Female,15,893.0,59.53333333333333,9,6,0,Active Learners
+U02428,30,Male,2,548.22,274.11,0,2,3,Premium Learners
+U02429,30,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02430,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02431,16,Male,1,327.99,327.99,0,1,3,Premium Learners
+U02432,30,Female,15,1593.46,106.23066666666666,9,6,0,Active Learners
+U02433,15,Female,1,117.68,117.68,0,1,1,Young Budget Learners
+U02434,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02435,17,Male,1,487.92,487.92,0,1,3,Premium Learners
+U02436,16,Male,3,445.67,148.55666666666667,1,2,1,Young Budget Learners
+U02437,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02438,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02439,22,Female,1,276.37,276.37,0,1,3,Premium Learners
+U02440,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02441,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02442,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02443,22,Female,2,95.21000000000001,47.605000000000004,0,2,1,Young Budget Learners
+U02444,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02445,26,Female,14,1507.12,107.65142857142857,8,6,0,Active Learners
+U02446,29,Male,2,490.9,245.45,1,1,3,Premium Learners
+U02447,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02448,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02449,32,Male,1,285.05,285.05,0,1,3,Premium Learners
+U02450,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02451,31,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02452,23,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02453,29,Female,1,212.39,212.39,0,1,3,Premium Learners
+U02454,28,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02455,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02456,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02457,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02458,26,Female,2,443.7,221.85,0,2,3,Premium Learners
+U02459,33,Male,12,625.46,52.12166666666667,9,3,0,Active Learners
+U02460,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02461,15,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02462,26,Male,1,327.99,327.99,0,1,3,Premium Learners
+U02463,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02464,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02465,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02466,23,Male,4,365.96000000000004,91.49000000000001,2,2,1,Young Budget Learners
+U02467,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02468,29,Female,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02469,21,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02470,34,Male,13,734.32,56.48615384615385,9,4,0,Active Learners
+U02471,16,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02472,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02473,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02474,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02475,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02476,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02477,17,Male,1,342.61,342.61,0,1,3,Premium Learners
+U02478,30,Male,2,490.9,245.45,1,1,3,Premium Learners
+U02479,19,Female,4,285.05,71.2625,3,1,1,Young Budget Learners
+U02480,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02481,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02482,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02483,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02484,25,Female,4,285.05,71.2625,3,1,2,Mature Budget Learners
+U02485,22,Male,14,621.35,44.38214285714286,10,4,0,Active Learners
+U02486,29,Male,2,177.34,88.67,1,1,2,Mature Budget Learners
+U02487,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02488,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02489,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02490,24,Female,13,0.78,0.060000000000000005,12,1,0,Active Learners
+U02491,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02492,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02493,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02494,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02495,28,Male,2,89.59,44.795,1,1,2,Mature Budget Learners
+U02496,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02497,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02498,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02499,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02500,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02501,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02502,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02503,16,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02504,34,Female,4,326.02,81.505,3,1,2,Mature Budget Learners
+U02505,35,Female,1,248.1,248.1,0,1,3,Premium Learners
+U02506,16,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02507,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02508,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02509,24,Male,3,0.78,0.26,2,1,1,Young Budget Learners
+U02510,23,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02511,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02512,15,Female,14,934.95,66.78214285714286,11,3,0,Active Learners
+U02513,23,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02514,17,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02515,15,Male,11,996.46,90.58727272727273,5,6,0,Active Learners
+U02516,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02517,30,Female,2,464.39,232.195,0,2,3,Premium Learners
+U02518,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02519,29,Male,2,89.59,44.795,1,1,2,Mature Budget Learners
+U02520,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02521,25,Male,4,89.59,22.3975,3,1,2,Mature Budget Learners
+U02522,21,Female,1,117.68,117.68,0,1,1,Young Budget Learners
+U02523,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02524,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02525,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02526,30,Female,2,461.65000000000003,230.82500000000002,0,2,3,Premium Learners
+U02527,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02528,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02529,17,Female,3,299.57,99.85666666666667,2,1,1,Young Budget Learners
+U02530,21,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02531,22,Female,4,0.0,0.0,4,0,1,Young Budget Learners
+U02532,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02533,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02534,25,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02535,26,Female,2,327.99,163.995,1,1,3,Premium Learners
+U02536,16,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02537,31,Female,12,1763.05,146.92083333333332,6,6,0,Active Learners
+U02538,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02539,20,Female,2,394.26,197.13,1,1,3,Premium Learners
+U02540,33,Female,15,1028.3,68.55333333333333,10,5,0,Active Learners
+U02541,18,Female,13,1775.24,136.55692307692308,7,6,0,Active Learners
+U02542,35,Female,13,815.93,62.76384615384615,8,5,0,Active Learners
+U02543,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02544,29,Male,1,490.9,490.9,0,1,3,Premium Learners
+U02545,16,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02546,27,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02547,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02548,25,Male,2,487.92,243.96,1,1,3,Premium Learners
+U02549,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02550,18,Male,1,327.99,327.99,0,1,3,Premium Learners
+U02551,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02552,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02553,35,Female,2,487.92,243.96,1,1,3,Premium Learners
+U02554,32,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02555,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02556,18,Female,1,276.37,276.37,0,1,3,Premium Learners
+U02557,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02558,23,Female,4,0.78,0.195,3,1,1,Young Budget Learners
+U02559,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02560,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02561,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02562,18,Male,4,326.02,81.505,3,1,1,Young Budget Learners
+U02563,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02564,19,Female,13,1558.96,119.92,7,6,0,Active Learners
+U02565,32,Male,1,327.99,327.99,0,1,3,Premium Learners
+U02566,30,Female,14,1608.62,114.90142857142857,9,5,0,Active Learners
+U02567,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02568,33,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02569,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02570,25,Female,1,472.28,472.28,0,1,3,Premium Learners
+U02571,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02572,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02573,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02574,24,Male,1,346.71,346.71,0,1,3,Premium Learners
+U02575,30,Female,2,285.05,142.525,1,1,2,Mature Budget Learners
+U02576,17,Female,1,117.68,117.68,0,1,1,Young Budget Learners
+U02577,21,Female,2,285.05,142.525,1,1,1,Young Budget Learners
+U02578,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02579,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02580,17,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02581,22,Female,2,346.71,173.355,1,1,3,Premium Learners
+U02582,23,Male,15,648.64,43.242666666666665,12,3,0,Active Learners
+U02583,33,Male,14,759.86,54.27571428571429,11,3,0,Active Learners
+U02584,20,Male,2,0.78,0.39,1,1,1,Young Budget Learners
+U02585,32,Male,2,465.75,232.875,0,2,3,Premium Learners
+U02586,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02587,30,Male,2,285.05,142.525,1,1,2,Mature Budget Learners
+U02588,18,Male,1,415.51,415.51,0,1,3,Premium Learners
+U02589,26,Female,1,0.78,0.78,0,1,2,Mature Budget Learners
+U02590,20,Male,2,248.1,124.05,1,1,1,Young Budget Learners
+U02591,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02592,15,Male,2,472.28,236.14,1,1,3,Premium Learners
+U02593,16,Male,12,1432.53,119.3775,8,4,0,Active Learners
+U02594,18,Female,1,327.99,327.99,0,1,3,Premium Learners
+U02595,17,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U02596,19,Female,1,212.39,212.39,0,1,3,Premium Learners
+U02597,17,Female,2,269.71,134.855,0,2,1,Young Budget Learners
+U02598,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02599,33,Female,2,436.29999999999995,218.14999999999998,0,2,3,Premium Learners
+U02600,17,Male,3,623.0799999999999,207.6933333333333,1,2,3,Premium Learners
+U02601,19,Female,4,0.0,0.0,4,0,1,Young Budget Learners
+U02602,33,Male,13,974.75,74.98076923076923,10,3,0,Active Learners
+U02603,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02604,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02605,22,Male,12,1083.68,90.30666666666667,7,5,0,Active Learners
+U02606,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02607,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02608,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02609,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02610,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02611,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02612,22,Male,14,966.49,69.035,9,5,0,Active Learners
+U02613,23,Female,2,177.34,88.67,1,1,1,Young Budget Learners
+U02614,30,Female,13,919.88,70.76,9,4,0,Active Learners
+U02615,33,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02616,19,Female,13,1265.18,97.32153846153847,8,5,0,Active Learners
+U02617,23,Female,4,490.9,122.725,3,1,1,Young Budget Learners
+U02618,23,Male,3,0.0,0.0,3,0,1,Young Budget Learners
+U02619,24,Female,1,212.39,212.39,0,1,3,Premium Learners
+U02620,30,Female,2,37.89,18.945,1,1,2,Mature Budget Learners
+U02621,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02622,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02623,32,Female,11,679.7199999999999,61.79272727272726,7,4,0,Active Learners
+U02624,16,Female,3,490.9,163.63333333333333,2,1,1,Young Budget Learners
+U02625,22,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02626,21,Female,3,212.39,70.79666666666667,2,1,1,Young Budget Learners
+U02627,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02628,33,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02629,35,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U02630,20,Male,12,670.63,55.88583333333333,10,2,0,Active Learners
+U02631,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02632,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02633,19,Female,14,1004.95,71.78214285714286,9,5,0,Active Learners
+U02634,29,Female,1,57.32,57.32,0,1,2,Mature Budget Learners
+U02635,16,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02636,20,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02637,28,Male,2,0.78,0.39,1,1,2,Mature Budget Learners
+U02638,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02639,22,Female,1,212.39,212.39,0,1,3,Premium Learners
+U02640,34,Female,3,654.01,218.00333333333333,1,2,3,Premium Learners
+U02641,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02642,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02643,17,Female,15,1460.84,97.38933333333333,9,6,0,Active Learners
+U02644,23,Male,4,234.66,58.665,2,2,1,Young Budget Learners
+U02645,26,Female,10,889.27,88.92699999999999,6,4,0,Active Learners
+U02646,26,Male,2,736.02,368.01,0,2,3,Premium Learners
+U02647,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02648,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02649,34,Female,1,472.28,472.28,0,1,3,Premium Learners
+U02650,29,Female,2,248.1,124.05,1,1,2,Mature Budget Learners
+U02651,16,Female,16,1113.95,69.621875,10,6,0,Active Learners
+U02652,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02653,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02654,27,Male,1,415.51,415.51,0,1,3,Premium Learners
+U02655,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02656,34,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U02657,31,Male,1,177.34,177.34,0,1,2,Mature Budget Learners
+U02658,30,Male,3,285.05,95.01666666666667,2,1,2,Mature Budget Learners
+U02659,17,Male,2,248.1,124.05,1,1,1,Young Budget Learners
+U02660,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02661,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02662,32,Male,2,117.68,58.84,1,1,2,Mature Budget Learners
+U02663,27,Female,14,1017.04,72.64571428571428,11,3,0,Active Learners
+U02664,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02665,21,Female,1,37.89,37.89,0,1,1,Young Budget Learners
+U02666,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02667,22,Female,1,248.1,248.1,0,1,3,Premium Learners
+U02668,26,Male,3,57.32,19.106666666666666,2,1,2,Mature Budget Learners
+U02669,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02670,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02671,15,Female,1,299.57,299.57,0,1,3,Premium Learners
+U02672,32,Male,14,1012.26,72.30428571428571,10,4,0,Active Learners
+U02673,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02674,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02675,34,Female,4,346.71,86.6775,3,1,2,Mature Budget Learners
+U02676,15,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02677,33,Male,3,490.9,163.63333333333333,2,1,2,Mature Budget Learners
+U02678,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02679,18,Male,11,1043.46,94.86,6,5,0,Active Learners
+U02680,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02681,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02682,35,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U02683,28,Male,15,2578.46,171.89733333333334,7,8,0,Active Learners
+U02684,28,Male,14,2747.3,196.2357142857143,6,8,0,Active Learners
+U02685,27,Female,1,487.92,487.92,0,1,3,Premium Learners
+U02686,19,Female,4,814.89,203.7225,2,2,3,Premium Learners
+U02687,34,Male,1,212.39,212.39,0,1,3,Premium Learners
+U02688,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02689,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02690,24,Male,4,394.26,98.565,3,1,1,Young Budget Learners
+U02691,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02692,23,Male,3,117.68,39.22666666666667,2,1,1,Young Budget Learners
+U02693,19,Male,1,342.61,342.61,0,1,3,Premium Learners
+U02694,30,Female,2,627.56,313.78,0,2,3,Premium Learners
+U02695,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02696,25,Female,2,490.9,245.45,1,1,3,Premium Learners
+U02697,22,Female,4,437.08,109.27,1,3,1,Young Budget Learners
+U02698,18,Female,12,1798.36,149.86333333333332,7,5,0,Active Learners
+U02699,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02700,18,Female,1,57.32,57.32,0,1,1,Young Budget Learners
+U02701,23,Female,4,425.44,106.36,2,2,1,Young Budget Learners
+U02702,15,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02703,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02704,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02705,31,Male,2,394.26,197.13,1,1,3,Premium Learners
+U02706,21,Female,1,37.89,37.89,0,1,1,Young Budget Learners
+U02707,19,Female,1,117.68,117.68,0,1,1,Young Budget Learners
+U02708,25,Male,1,472.28,472.28,0,1,3,Premium Learners
+U02709,19,Female,12,1256.18,104.68166666666667,7,5,0,Active Learners
+U02710,23,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02711,20,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02712,34,Female,2,472.28,236.14,1,1,3,Premium Learners
+U02713,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02714,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02715,22,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02716,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02717,31,Male,1,285.05,285.05,0,1,3,Premium Learners
+U02718,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02719,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02720,22,Male,1,212.39,212.39,0,1,3,Premium Learners
+U02721,26,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02722,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02723,25,Female,1,327.99,327.99,0,1,3,Premium Learners
+U02724,35,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02725,23,Male,1,415.51,415.51,0,1,3,Premium Learners
+U02726,25,Female,4,0.0,0.0,4,0,2,Mature Budget Learners
+U02727,34,Male,2,394.26,197.13,1,1,2,Mature Budget Learners
+U02728,33,Female,1,276.37,276.37,0,1,3,Premium Learners
+U02729,20,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02730,27,Female,1,299.57,299.57,0,1,3,Premium Learners
+U02731,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02732,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02733,31,Male,14,1498.86,107.06142857142856,10,4,0,Active Learners
+U02734,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02735,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02736,15,Male,1,212.39,212.39,0,1,1,Young Budget Learners
+U02737,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02738,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02739,15,Female,1,487.92,487.92,0,1,3,Premium Learners
+U02740,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02741,18,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02742,25,Female,2,285.05,142.525,1,1,3,Premium Learners
+U02743,33,Male,14,800.46,57.175714285714285,10,4,0,Active Learners
+U02744,24,Female,1,342.61,342.61,0,1,3,Premium Learners
+U02745,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02746,28,Male,3,117.68,39.22666666666667,2,1,2,Mature Budget Learners
+U02747,30,Male,3,53.86,17.953333333333333,2,1,2,Mature Budget Learners
+U02748,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02749,30,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02750,23,Female,2,57.32,28.66,1,1,1,Young Budget Learners
+U02751,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02752,32,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02753,26,Female,1,53.86,53.86,0,1,2,Mature Budget Learners
+U02754,34,Male,13,888.76,68.36615384615385,8,5,0,Active Learners
+U02755,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02756,32,Female,2,326.02,163.01,1,1,2,Mature Budget Learners
+U02757,16,Male,1,415.51,415.51,0,1,3,Premium Learners
+U02758,25,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02759,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02760,31,Male,3,374.64000000000004,124.88000000000001,1,2,2,Mature Budget Learners
+U02761,31,Female,4,394.26,98.565,3,1,2,Mature Budget Learners
+U02762,21,Female,2,314.26,157.13,0,2,3,Premium Learners
+U02763,28,Male,3,574.12,191.37333333333333,1,2,3,Premium Learners
+U02764,32,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U02765,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02766,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02767,31,Male,14,1377.85,98.41785714285713,9,5,0,Active Learners
+U02768,34,Female,2,472.28,236.14,1,1,3,Premium Learners
+U02769,19,Male,3,753.2,251.0666666666667,0,3,3,Premium Learners
+U02770,31,Male,14,1389.02,99.21571428571428,9,5,0,Active Learners
+U02771,18,Female,1,0.78,0.78,0,1,1,Young Budget Learners
+U02772,31,Male,1,177.34,177.34,0,1,2,Mature Budget Learners
+U02773,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02774,19,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02775,24,Female,12,1423.51,118.62583333333333,6,6,0,Active Learners
+U02776,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02777,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02778,29,Male,3,0.0,0.0,3,0,2,Mature Budget Learners
+U02779,19,Female,3,809.77,269.92333333333335,1,2,3,Premium Learners
+U02780,26,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02781,24,Female,3,700.31,233.43666666666664,1,2,3,Premium Learners
+U02782,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02783,30,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02784,23,Male,2,248.1,124.05,1,1,1,Young Budget Learners
+U02785,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02786,25,Male,12,1390.83,115.90249999999999,8,4,0,Active Learners
+U02787,21,Male,1,346.71,346.71,0,1,3,Premium Learners
+U02788,20,Female,12,1273.64,106.13666666666667,6,6,0,Active Learners
+U02789,21,Male,4,0.0,0.0,4,0,1,Young Budget Learners
+U02790,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02791,27,Male,13,917.89,70.60692307692308,9,4,0,Active Learners
+U02792,27,Female,14,795.72,56.83714285714286,10,4,0,Active Learners
+U02793,22,Female,14,1449.91,103.56500000000001,9,5,0,Active Learners
+U02794,33,Female,2,342.61,171.305,1,1,2,Mature Budget Learners
+U02795,31,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02796,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02797,34,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U02798,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02799,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02800,34,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02801,15,Female,3,0.78,0.26,2,1,1,Young Budget Learners
+U02802,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02803,26,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02804,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02805,16,Male,1,57.32,57.32,0,1,1,Young Budget Learners
+U02806,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02807,18,Female,4,559.0999999999999,139.77499999999998,2,2,1,Young Budget Learners
+U02808,35,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02809,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02810,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02811,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02812,17,Male,1,119.04,119.04,0,1,1,Young Budget Learners
+U02813,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02814,27,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02815,15,Female,4,389.73,97.4325,2,2,1,Young Budget Learners
+U02816,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02817,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02818,32,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U02819,20,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02820,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02821,27,Male,11,1173.96,106.72363636363637,7,4,0,Active Learners
+U02822,15,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02823,31,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02824,28,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02825,34,Male,13,1636.01,125.84692307692308,6,7,0,Active Learners
+U02826,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02827,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02828,32,Female,2,490.9,245.45,1,1,3,Premium Learners
+U02829,19,Female,1,89.59,89.59,0,1,1,Young Budget Learners
+U02830,34,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02831,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02832,31,Male,11,0.78,0.07090909090909091,10,1,0,Active Learners
+U02833,21,Female,2,342.61,171.305,1,1,3,Premium Learners
+U02834,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02835,31,Male,1,117.68,117.68,0,1,2,Mature Budget Learners
+U02836,17,Female,1,472.28,472.28,0,1,3,Premium Learners
+U02837,31,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02838,35,Male,2,837.6099999999999,418.80499999999995,0,2,3,Premium Learners
+U02839,18,Female,4,0.0,0.0,4,0,1,Young Budget Learners
+U02840,29,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02841,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02842,20,Female,2,490.9,245.45,1,1,3,Premium Learners
+U02843,26,Male,14,1296.66,92.61857142857143,8,6,0,Active Learners
+U02844,21,Female,12,1101.98,91.83166666666666,8,4,0,Active Learners
+U02845,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02846,29,Female,1,299.57,299.57,0,1,3,Premium Learners
+U02847,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02848,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02849,31,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02850,25,Female,13,993.9,76.45384615384616,7,6,0,Active Learners
+U02851,30,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02852,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02853,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02854,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02855,18,Female,1,327.99,327.99,0,1,3,Premium Learners
+U02856,19,Female,1,472.28,472.28,0,1,3,Premium Learners
+U02857,35,Male,12,1001.5,83.45833333333333,8,4,0,Active Learners
+U02858,16,Female,4,0.0,0.0,4,0,1,Young Budget Learners
+U02859,26,Female,2,654.01,327.005,0,2,3,Premium Learners
+U02860,17,Male,1,0.78,0.78,0,1,1,Young Budget Learners
+U02861,29,Male,1,346.71,346.71,0,1,3,Premium Learners
+U02862,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02863,29,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02864,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02865,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02866,20,Male,2,326.02,163.01,1,1,1,Young Budget Learners
+U02867,19,Male,2,177.34,88.67,1,1,1,Young Budget Learners
+U02868,25,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02869,26,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02870,27,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02871,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02872,21,Female,2,342.61,171.305,1,1,3,Premium Learners
+U02873,33,Female,3,53.86,17.953333333333333,2,1,2,Mature Budget Learners
+U02874,32,Male,11,1151.3899999999999,104.67181818181817,6,5,0,Active Learners
+U02875,27,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02876,24,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02877,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02878,23,Male,2,534.55,267.275,0,2,3,Premium Learners
+U02879,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02880,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02881,27,Male,4,276.37,69.0925,3,1,2,Mature Budget Learners
+U02882,33,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02883,16,Female,12,2314.35,192.86249999999998,5,7,0,Active Learners
+U02884,31,Female,3,0.78,0.26,2,1,2,Mature Budget Learners
+U02885,22,Male,3,342.61,114.20333333333333,2,1,1,Young Budget Learners
+U02886,35,Male,3,89.59,29.863333333333333,2,1,2,Mature Budget Learners
+U02887,30,Male,4,476.90999999999997,119.22749999999999,2,2,2,Mature Budget Learners
+U02888,20,Male,1,117.68,117.68,0,1,1,Young Budget Learners
+U02889,28,Female,1,326.02,326.02,0,1,3,Premium Learners
+U02890,18,Male,2,0.0,0.0,2,0,1,Young Budget Learners
+U02891,27,Female,3,702.3,234.1,0,3,3,Premium Learners
+U02892,26,Female,1,472.28,472.28,0,1,3,Premium Learners
+U02893,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02894,15,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02895,21,Female,2,53.86,26.93,1,1,1,Young Budget Learners
+U02896,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02897,27,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02898,22,Female,4,619.76,154.94,1,3,3,Premium Learners
+U02899,28,Female,13,327.99,25.23,12,1,0,Active Learners
+U02900,35,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02901,30,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02902,27,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02903,27,Male,1,487.92,487.92,0,1,3,Premium Learners
+U02904,18,Male,1,346.71,346.71,0,1,3,Premium Learners
+U02905,27,Female,2,119.04,59.52,1,1,2,Mature Budget Learners
+U02906,24,Male,3,591.3199999999999,197.10666666666665,1,2,3,Premium Learners
+U02907,17,Female,2,415.51,207.755,1,1,3,Premium Learners
+U02908,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02909,19,Female,14,1205.39,86.09928571428573,10,4,0,Active Learners
+U02910,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02911,34,Female,1,490.9,490.9,0,1,3,Premium Learners
+U02912,27,Male,2,212.39,106.195,1,1,2,Mature Budget Learners
+U02913,22,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02914,31,Female,2,57.32,28.66,1,1,2,Mature Budget Learners
+U02915,33,Female,14,415.51,29.679285714285715,13,1,0,Active Learners
+U02916,20,Male,15,2093.42,139.56133333333335,9,6,0,Active Learners
+U02917,32,Female,1,487.92,487.92,0,1,3,Premium Learners
+U02918,19,Female,2,0.0,0.0,2,0,1,Young Budget Learners
+U02919,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02920,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02921,16,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02922,25,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02923,27,Male,3,818.89,272.9633333333333,1,2,3,Premium Learners
+U02924,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02925,18,Female,4,513.3,128.325,2,2,1,Young Budget Learners
+U02926,24,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02927,20,Male,15,1865.3400000000001,124.35600000000001,8,7,0,Active Learners
+U02928,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02929,16,Female,1,472.28,472.28,0,1,3,Premium Learners
+U02930,26,Female,1,285.05,285.05,0,1,3,Premium Learners
+U02931,28,Female,15,156.93,10.462,13,2,0,Active Learners
+U02932,17,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02933,34,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02934,29,Female,1,299.57,299.57,0,1,3,Premium Learners
+U02935,25,Female,2,700.56,350.28,0,2,3,Premium Learners
+U02936,35,Female,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02937,23,Male,13,648.58,49.89076923076924,7,6,0,Active Learners
+U02938,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02939,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02940,18,Female,3,346.71,115.57,2,1,1,Young Budget Learners
+U02941,22,Male,12,907.5,75.625,7,5,0,Active Learners
+U02942,18,Male,3,415.51,138.50333333333333,2,1,1,Young Budget Learners
+U02943,19,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02944,23,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02945,23,Female,12,1621.1599999999999,135.09666666666666,5,7,0,Active Learners
+U02946,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02947,18,Female,11,912.1299999999999,82.92090909090908,7,4,0,Active Learners
+U02948,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02949,17,Female,2,787.49,393.745,0,2,3,Premium Learners
+U02950,35,Male,4,342.61,85.6525,3,1,2,Mature Budget Learners
+U02951,28,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02952,32,Male,2,0.0,0.0,2,0,2,Mature Budget Learners
+U02953,21,Male,1,285.05,285.05,0,1,3,Premium Learners
+U02954,35,Female,2,487.92,243.96,1,1,3,Premium Learners
+U02955,25,Male,1,57.32,57.32,0,1,2,Mature Budget Learners
+U02956,18,Male,2,53.86,26.93,1,1,1,Young Budget Learners
+U02957,31,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02958,33,Male,12,1338.41,111.53416666666668,8,4,0,Active Learners
+U02959,29,Male,2,276.37,138.185,1,1,2,Mature Budget Learners
+U02960,24,Male,1,299.57,299.57,0,1,3,Premium Learners
+U02961,25,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02962,23,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02963,18,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02964,33,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02965,16,Male,1,327.99,327.99,0,1,3,Premium Learners
+U02966,26,Female,4,0.0,0.0,4,0,2,Mature Budget Learners
+U02967,21,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02968,34,Female,2,511.96,255.98,0,2,3,Premium Learners
+U02969,18,Female,13,1177.78,90.59846153846154,8,5,0,Active Learners
+U02970,34,Male,2,90.37,45.185,0,2,2,Mature Budget Learners
+U02971,20,Female,13,776.89,59.76076923076923,10,3,0,Active Learners
+U02972,35,Male,2,580.49,290.245,0,2,3,Premium Learners
+U02973,28,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02974,31,Female,14,1206.08,86.14857142857143,10,4,0,Active Learners
+U02975,22,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02976,28,Female,16,1526.86,95.42875,11,5,0,Active Learners
+U02977,33,Male,1,394.26,394.26,0,1,3,Premium Learners
+U02978,18,Female,4,248.1,62.025,3,1,1,Young Budget Learners
+U02979,26,Male,1,212.39,212.39,0,1,3,Premium Learners
+U02980,27,Male,12,804.66,67.05499999999999,8,4,0,Active Learners
+U02981,23,Male,14,1177.0,84.07142857142857,10,4,0,Active Learners
+U02982,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02983,35,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02984,35,Female,14,1574.03,112.43071428571429,10,4,0,Active Learners
+U02985,35,Male,1,0.78,0.78,0,1,2,Mature Budget Learners
+U02986,16,Male,2,590.71,295.355,0,2,3,Premium Learners
+U02987,26,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02988,17,Male,1,0.0,0.0,1,0,1,Young Budget Learners
+U02989,22,Male,11,968.91,88.08272727272727,6,5,0,Active Learners
+U02990,22,Male,2,472.28,236.14,1,1,3,Premium Learners
+U02991,27,Female,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02992,24,Female,12,1913.78,159.48166666666665,7,5,0,Active Learners
+U02993,20,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02994,31,Female,14,1069.44,76.38857142857144,9,5,0,Active Learners
+U02995,16,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U02996,32,Male,1,0.0,0.0,1,0,2,Mature Budget Learners
+U02997,21,Female,1,0.0,0.0,1,0,1,Young Budget Learners
+U02998,33,Male,1,37.89,37.89,0,1,2,Mature Budget Learners
+U02999,20,Male,1,37.89,37.89,0,1,1,Young Budget Learners
+U03000,15,Male,1,394.26,394.26,0,1,3,Premium Learners
