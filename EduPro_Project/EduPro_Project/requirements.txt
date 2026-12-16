@@ -1,10 +1,13 @@
 
+
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 streamlit
+plotly
 openpyxl
 jupyter
 notebook
+joblib
