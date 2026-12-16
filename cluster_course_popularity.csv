@@ -1,0 +1,296 @@
+Cluster,CourseID,Enrollment_Count,Average_Transaction_Amount,CourseName,CourseCategory,CourseType,CourseLevel,CoursePrice,CourseRating,Cluster_Size,Popularity_Score
+0,CR00045,39,0.0,Financial Modeling,Finance,Free,Advanced,0.0,1.59,382,0.10209424083769633
+0,CR00007,38,0.0,UI/UX Design,Design,Free,Advanced,0.0,2.61,382,0.09947643979057591
+0,CR00010,38,0.0,3D Modeling,Design,Free,Advanced,0.0,4.45,382,0.09947643979057591
+0,CR00032,37,0.0,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,2.38,382,0.0968586387434555
+0,CR00014,36,0.0,Sales Mastery,Business,Free,Advanced,0.0,3.15,382,0.09424083769633508
+0,CR00008,35,0.0,Photoshop Mastery,Design,Free,Advanced,0.0,1.52,382,0.09162303664921466
+0,CR00018,35,0.0,Social Media Marketing,Marketing,Free,Advanced,0.0,2.01,382,0.09162303664921466
+0,CR00053,35,0.0,React for Beginners,Web Development,Free,Advanced,0.0,2.67,382,0.09162303664921466
+0,CR00013,33,0.0,Finance for Startups,Business,Free,Advanced,0.0,2.0,382,0.08638743455497382
+0,CR00027,31,0.0,Neural Networks,Machine Learning,Free,Advanced,0.0,1.81,382,0.08115183246073299
+0,CR00019,28,0.0,Content Marketing,Marketing,Free,Advanced,0.0,2.98,382,0.07329842931937172
+0,CR00017,21,0.0,SEO Mastery,Marketing,Free,Advanced,0.0,4.79,382,0.0549738219895288
+0,CR00051,4,37.89,HTML & CSS,Web Development,Paid,Advanced,37.89,1.3,382,0.010471204188481676
+0,CR00055,4,57.32,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,4.74,382,0.010471204188481676
+0,CR00005,3,0.0,Full Stack Development,Programming,Free,Beginner,0.0,1.28,382,0.007853403141361256
+0,CR00030,3,0.0,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,1.73,382,0.007853403141361256
+0,CR00052,3,0.0,JavaScript Mastery,Web Development,Free,Beginner,0.0,2.2,382,0.007853403141361256
+0,CR00020,2,0.0,Email Marketing,Marketing,Free,Intermediate,0.0,4.11,382,0.005235602094240838
+0,CR00031,2,0.0,Network Security,Cybersecurity,Free,Intermediate,0.0,1.91,382,0.005235602094240838
+0,CR00033,2,0.0,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,3.93,382,0.005235602094240838
+0,CR00002,1,0.0,Java Programming,Programming,Free,Intermediate,0.0,2.43,382,0.002617801047120419
+0,CR00003,1,0.0,C++ for Beginners,Programming,Free,Beginner,0.0,3.85,382,0.002617801047120419
+0,CR00004,1,0.0,Advanced Python,Programming,Free,Beginner,0.0,2.88,382,0.002617801047120419
+0,CR00006,1,276.37,Graphic Design Basics,Design,Paid,Advanced,276.37,2.72,382,0.002617801047120419
+0,CR00024,1,117.68,Big Data Analytics,Data Science,Paid,Advanced,117.68,2.57,382,0.002617801047120419
+0,CR00028,1,0.78,Deep Learning,Machine Learning,Paid,Advanced,0.78,3.89,382,0.002617801047120419
+0,CR00029,1,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,382,0.002617801047120419
+0,CR00036,1,0.0,Agile Project Management,Project Management,Free,Beginner,0.0,4.68,382,0.002617801047120419
+0,CR00042,1,0.0,Investment Strategies,Finance,Free,Intermediate,0.0,4.1,382,0.002617801047120419
+0,CR00044,1,119.04,Personal Finance,Finance,Paid,Intermediate,119.04,2.75,382,0.002617801047120419
+0,CR00048,1,0.0,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,3.64,382,0.002617801047120419
+0,CR00056,1,212.39,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,3.15,382,0.002617801047120419
+0,CR00060,1,0.0,Content Creation,Digital Marketing,Free,Beginner,0.0,2.14,382,0.002617801047120419
+1,CR00035,42,0.0,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,4.94,425,0.0988235294117647
+1,CR00043,42,0.0,Corporate Finance,Finance,Free,Beginner,0.0,4.14,425,0.0988235294117647
+1,CR00009,37,0.0,Web Design Fundamentals,Design,Free,Beginner,0.0,4.51,425,0.08705882352941176
+1,CR00003,36,0.0,C++ for Beginners,Programming,Free,Beginner,0.0,3.85,425,0.08470588235294117
+1,CR00048,36,0.0,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,3.64,425,0.08470588235294117
+1,CR00036,35,0.0,Agile Project Management,Project Management,Free,Beginner,0.0,4.68,425,0.08235294117647059
+1,CR00058,35,0.0,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,4.44,425,0.08235294117647059
+1,CR00060,35,0.0,Content Creation,Digital Marketing,Free,Beginner,0.0,2.14,425,0.08235294117647059
+1,CR00022,34,0.0,Data Visualization,Data Science,Free,Beginner,0.0,3.65,425,0.08
+1,CR00054,32,0.0,Backend Development with Node.js,Web Development,Free,Beginner,0.0,3.32,425,0.07529411764705882
+1,CR00004,31,0.0,Advanced Python,Programming,Free,Beginner,0.0,2.88,425,0.07294117647058823
+1,CR00052,31,0.0,JavaScript Mastery,Web Development,Free,Beginner,0.0,2.2,425,0.07294117647058823
+1,CR00005,26,0.0,Full Stack Development,Programming,Free,Beginner,0.0,1.28,425,0.0611764705882353
+1,CR00029,21,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,425,0.04941176470588235
+1,CR00041,4,53.86,Financial Accounting,Finance,Paid,Beginner,53.86,2.47,425,0.009411764705882352
+1,CR00042,4,0.0,Investment Strategies,Finance,Free,Intermediate,0.0,4.1,425,0.009411764705882352
+1,CR00001,2,472.28,Python Basics,Programming,Paid,Beginner,472.28,4.74,425,0.004705882352941176
+1,CR00020,2,0.0,Email Marketing,Marketing,Free,Intermediate,0.0,4.11,425,0.004705882352941176
+1,CR00025,2,299.57,Statistical Analysis,Data Science,Paid,Beginner,299.57,3.74,425,0.004705882352941176
+1,CR00033,2,0.0,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,3.93,425,0.004705882352941176
+1,CR00015,1,285.05,Leadership Essentials,Business,Paid,Beginner,285.05,1.96,425,0.002352941176470588
+1,CR00021,1,0.0,Data Analysis with Python,Data Science,Free,Intermediate,0.0,3.6,425,0.002352941176470588
+1,CR00032,1,0.0,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,2.38,425,0.002352941176470588
+1,CR00037,1,0.0,Scrum Essentials,Project Management,Free,Intermediate,0.0,3.45,425,0.002352941176470588
+1,CR00046,1,248.1,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,1.2,425,0.002352941176470588
+2,CR00021,122,0.0,Data Analysis with Python,Data Science,Free,Intermediate,0.0,3.6,456,0.2675438596491228
+2,CR00058,122,0.0,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,4.44,456,0.2675438596491228
+2,CR00025,118,299.57,Statistical Analysis,Data Science,Paid,Beginner,299.57,3.74,456,0.25877192982456143
+2,CR00048,118,0.0,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,3.64,456,0.25877192982456143
+2,CR00022,116,0.0,Data Visualization,Data Science,Free,Beginner,0.0,3.65,456,0.2543859649122807
+2,CR00041,116,53.86,Financial Accounting,Finance,Paid,Beginner,53.86,2.47,456,0.2543859649122807
+2,CR00043,114,0.0,Corporate Finance,Finance,Free,Beginner,0.0,4.14,456,0.25
+2,CR00019,113,0.0,Content Marketing,Marketing,Free,Advanced,0.0,2.98,456,0.24780701754385964
+2,CR00036,113,0.0,Agile Project Management,Project Management,Free,Beginner,0.0,4.68,456,0.24780701754385964
+2,CR00023,112,0.0,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,3.02,456,0.24561403508771928
+2,CR00040,112,327.99000000000007,Leadership in Projects,Project Management,Paid,Beginner,327.99,1.51,456,0.24561403508771928
+2,CR00045,111,0.0,Financial Modeling,Finance,Free,Advanced,0.0,1.59,456,0.24342105263157895
+2,CR00055,110,57.32,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,4.74,456,0.2412280701754386
+2,CR00001,109,472.28,Python Basics,Programming,Paid,Beginner,472.28,4.74,456,0.23903508771929824
+2,CR00003,108,0.0,C++ for Beginners,Programming,Free,Beginner,0.0,3.85,456,0.23684210526315788
+2,CR00015,108,285.05,Leadership Essentials,Business,Paid,Beginner,285.05,1.96,456,0.23684210526315788
+2,CR00030,108,0.0,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,1.73,456,0.23684210526315788
+2,CR00044,107,119.04,Personal Finance,Finance,Paid,Intermediate,119.04,2.75,456,0.23464912280701755
+2,CR00039,105,346.71,Project Planning,Project Management,Paid,Advanced,346.71,1.23,456,0.23026315789473684
+2,CR00054,105,0.0,Backend Development with Node.js,Web Development,Free,Beginner,0.0,3.32,456,0.23026315789473684
+2,CR00010,104,0.0,3D Modeling,Design,Free,Advanced,0.0,4.45,456,0.22807017543859648
+2,CR00018,104,0.0,Social Media Marketing,Marketing,Free,Advanced,0.0,2.01,456,0.22807017543859648
+2,CR00035,104,0.0,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,4.94,456,0.22807017543859648
+2,CR00038,104,342.61,Risk Management,Project Management,Paid,Intermediate,342.61,4.84,456,0.22807017543859648
+2,CR00007,103,0.0,UI/UX Design,Design,Free,Advanced,0.0,2.61,456,0.22587719298245615
+2,CR00012,103,487.92,Business Strategy,Business,Paid,Advanced,487.92,3.64,456,0.22587719298245615
+2,CR00060,103,0.0,Content Creation,Digital Marketing,Free,Beginner,0.0,2.14,456,0.22587719298245615
+2,CR00024,102,117.68,Big Data Analytics,Data Science,Paid,Advanced,117.68,2.57,456,0.2236842105263158
+2,CR00050,102,490.9,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,4.55,456,0.2236842105263158
+2,CR00051,102,37.89,HTML & CSS,Web Development,Paid,Advanced,37.89,1.3,456,0.2236842105263158
+2,CR00026,100,0.0,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,4.73,456,0.21929824561403508
+2,CR00049,100,415.51,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,3.11,456,0.21929824561403508
+2,CR00005,99,0.0,Full Stack Development,Programming,Free,Beginner,0.0,1.28,456,0.21710526315789475
+2,CR00016,99,0.0,Digital Marketing,Marketing,Free,Intermediate,0.0,4.72,456,0.21710526315789475
+2,CR00028,99,0.78,Deep Learning,Machine Learning,Paid,Advanced,0.78,3.89,456,0.21710526315789475
+2,CR00047,99,89.59,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,2.68,456,0.21710526315789475
+2,CR00002,98,0.0,Java Programming,Programming,Free,Intermediate,0.0,2.43,456,0.2149122807017544
+2,CR00013,98,0.0,Finance for Startups,Business,Free,Advanced,0.0,2.0,456,0.2149122807017544
+2,CR00014,97,0.0,Sales Mastery,Business,Free,Advanced,0.0,3.15,456,0.21271929824561403
+2,CR00033,97,0.0,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,3.93,456,0.21271929824561403
+2,CR00042,97,0.0,Investment Strategies,Finance,Free,Intermediate,0.0,4.1,456,0.21271929824561403
+2,CR00008,96,0.0,Photoshop Mastery,Design,Free,Advanced,0.0,1.52,456,0.21052631578947367
+2,CR00006,95,276.37,Graphic Design Basics,Design,Paid,Advanced,276.37,2.72,456,0.20833333333333334
+2,CR00020,95,0.0,Email Marketing,Marketing,Free,Intermediate,0.0,4.11,456,0.20833333333333334
+2,CR00017,94,0.0,SEO Mastery,Marketing,Free,Advanced,0.0,4.79,456,0.20614035087719298
+2,CR00053,94,0.0,React for Beginners,Web Development,Free,Advanced,0.0,2.67,456,0.20614035087719298
+2,CR00029,93,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,456,0.20394736842105263
+2,CR00032,93,0.0,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,2.38,456,0.20394736842105263
+2,CR00034,93,394.26,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,1.35,456,0.20394736842105263
+2,CR00046,93,248.1,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,1.2,456,0.20394736842105263
+2,CR00004,92,0.0,Advanced Python,Programming,Free,Beginner,0.0,2.88,456,0.20175438596491227
+2,CR00011,92,326.02,Entrepreneurship 101,Business,Paid,Intermediate,326.02,2.69,456,0.20175438596491227
+2,CR00037,91,0.0,Scrum Essentials,Project Management,Free,Intermediate,0.0,3.45,456,0.19956140350877194
+2,CR00027,90,0.0,Neural Networks,Machine Learning,Free,Advanced,0.0,1.81,456,0.19736842105263158
+2,CR00031,90,0.0,Network Security,Cybersecurity,Free,Intermediate,0.0,1.91,456,0.19736842105263158
+2,CR00052,90,0.0,JavaScript Mastery,Web Development,Free,Beginner,0.0,2.2,456,0.19736842105263158
+2,CR00056,89,212.39,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,3.15,456,0.19517543859649122
+2,CR00059,88,0.0,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,4.66,456,0.19298245614035087
+2,CR00009,82,0.0,Web Design Fundamentals,Design,Free,Beginner,0.0,4.51,456,0.17982456140350878
+2,CR00057,82,177.34,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,3.89,456,0.17982456140350878
+3,CR00021,38,0.0,Data Analysis with Python,Data Science,Free,Intermediate,0.0,3.6,626,0.06070287539936102
+3,CR00059,38,0.0,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,4.66,626,0.06070287539936102
+3,CR00017,37,0.0,SEO Mastery,Marketing,Free,Advanced,0.0,4.79,626,0.05910543130990415
+3,CR00029,36,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,626,0.05750798722044728
+3,CR00013,35,0.0,Finance for Startups,Business,Free,Advanced,0.0,2.0,626,0.05591054313099041
+3,CR00042,35,0.0,Investment Strategies,Finance,Free,Intermediate,0.0,4.1,626,0.05591054313099041
+3,CR00010,34,0.0,3D Modeling,Design,Free,Advanced,0.0,4.45,626,0.054313099041533544
+3,CR00014,34,0.0,Sales Mastery,Business,Free,Advanced,0.0,3.15,626,0.054313099041533544
+3,CR00028,34,0.78,Deep Learning,Machine Learning,Paid,Advanced,0.78,3.89,626,0.054313099041533544
+3,CR00007,33,0.0,UI/UX Design,Design,Free,Advanced,0.0,2.61,626,0.052715654952076675
+3,CR00053,33,0.0,React for Beginners,Web Development,Free,Advanced,0.0,2.67,626,0.052715654952076675
+3,CR00054,33,0.0,Backend Development with Node.js,Web Development,Free,Beginner,0.0,3.32,626,0.052715654952076675
+3,CR00047,32,89.59,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,2.68,626,0.051118210862619806
+3,CR00019,31,0.0,Content Marketing,Marketing,Free,Advanced,0.0,2.98,626,0.04952076677316294
+3,CR00033,31,0.0,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,3.93,626,0.04952076677316294
+3,CR00055,31,57.32,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,4.74,626,0.04952076677316294
+3,CR00058,31,0.0,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,4.44,626,0.04952076677316294
+3,CR00026,30,0.0,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,4.73,626,0.04792332268370607
+3,CR00035,30,0.0,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,4.94,626,0.04792332268370607
+3,CR00005,29,0.0,Full Stack Development,Programming,Free,Beginner,0.0,1.28,626,0.0463258785942492
+3,CR00009,29,0.0,Web Design Fundamentals,Design,Free,Beginner,0.0,4.51,626,0.0463258785942492
+3,CR00056,29,212.39,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,3.15,626,0.0463258785942492
+3,CR00057,29,177.33999999999997,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,3.89,626,0.0463258785942492
+3,CR00004,28,0.0,Advanced Python,Programming,Free,Beginner,0.0,2.88,626,0.04472843450479233
+3,CR00023,28,0.0,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,3.02,626,0.04472843450479233
+3,CR00032,28,0.0,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,2.38,626,0.04472843450479233
+3,CR00044,28,119.04,Personal Finance,Finance,Paid,Intermediate,119.04,2.75,626,0.04472843450479233
+3,CR00048,28,0.0,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,3.64,626,0.04472843450479233
+3,CR00002,27,0.0,Java Programming,Programming,Free,Intermediate,0.0,2.43,626,0.04313099041533546
+3,CR00012,27,487.92,Business Strategy,Business,Paid,Advanced,487.92,3.64,626,0.04313099041533546
+3,CR00051,27,37.89,HTML & CSS,Web Development,Paid,Advanced,37.89,1.3,626,0.04313099041533546
+3,CR00020,26,0.0,Email Marketing,Marketing,Free,Intermediate,0.0,4.11,626,0.04153354632587859
+3,CR00025,26,299.57,Statistical Analysis,Data Science,Paid,Beginner,299.57,3.74,626,0.04153354632587859
+3,CR00050,26,490.9,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,4.55,626,0.04153354632587859
+3,CR00052,26,0.0,JavaScript Mastery,Web Development,Free,Beginner,0.0,2.2,626,0.04153354632587859
+3,CR00024,25,117.68,Big Data Analytics,Data Science,Paid,Advanced,117.68,2.57,626,0.039936102236421724
+3,CR00027,25,0.0,Neural Networks,Machine Learning,Free,Advanced,0.0,1.81,626,0.039936102236421724
+3,CR00030,25,0.0,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,1.73,626,0.039936102236421724
+3,CR00003,24,0.0,C++ for Beginners,Programming,Free,Beginner,0.0,3.85,626,0.038338658146964855
+3,CR00006,24,276.37,Graphic Design Basics,Design,Paid,Advanced,276.37,2.72,626,0.038338658146964855
+3,CR00008,24,0.0,Photoshop Mastery,Design,Free,Advanced,0.0,1.52,626,0.038338658146964855
+3,CR00015,24,285.05,Leadership Essentials,Business,Paid,Beginner,285.05,1.96,626,0.038338658146964855
+3,CR00031,24,0.0,Network Security,Cybersecurity,Free,Intermediate,0.0,1.91,626,0.038338658146964855
+3,CR00034,24,394.26,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,1.35,626,0.038338658146964855
+3,CR00037,24,0.0,Scrum Essentials,Project Management,Free,Intermediate,0.0,3.45,626,0.038338658146964855
+3,CR00049,24,415.51,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,3.11,626,0.038338658146964855
+3,CR00018,23,0.0,Social Media Marketing,Marketing,Free,Advanced,0.0,2.01,626,0.036741214057507986
+3,CR00022,23,0.0,Data Visualization,Data Science,Free,Beginner,0.0,3.65,626,0.036741214057507986
+3,CR00043,23,0.0,Corporate Finance,Finance,Free,Beginner,0.0,4.14,626,0.036741214057507986
+3,CR00036,22,0.0,Agile Project Management,Project Management,Free,Beginner,0.0,4.68,626,0.03514376996805112
+3,CR00039,22,346.71,Project Planning,Project Management,Paid,Advanced,346.71,1.23,626,0.03514376996805112
+3,CR00011,21,326.02,Entrepreneurship 101,Business,Paid,Intermediate,326.02,2.69,626,0.03354632587859425
+3,CR00045,21,0.0,Financial Modeling,Finance,Free,Advanced,0.0,1.59,626,0.03354632587859425
+3,CR00060,21,0.0,Content Creation,Digital Marketing,Free,Beginner,0.0,2.14,626,0.03354632587859425
+3,CR00016,19,0.0,Digital Marketing,Marketing,Free,Intermediate,0.0,4.72,626,0.03035143769968051
+3,CR00038,19,342.61,Risk Management,Project Management,Paid,Intermediate,342.61,4.84,626,0.03035143769968051
+3,CR00001,18,472.28,Python Basics,Programming,Paid,Beginner,472.28,4.74,626,0.02875399361022364
+3,CR00040,18,327.99,Leadership in Projects,Project Management,Paid,Beginner,327.99,1.51,626,0.02875399361022364
+3,CR00041,18,53.86,Financial Accounting,Finance,Paid,Beginner,53.86,2.47,626,0.02875399361022364
+3,CR00046,17,248.1,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,1.2,626,0.027156549520766772
+4,CR00050,46,490.9,Computer Vision,Artificial Intelligence,Paid,Beginner,490.9,4.55,411,0.11192214111922141
+4,CR00025,45,299.57,Statistical Analysis,Data Science,Paid,Beginner,299.57,3.74,411,0.10948905109489052
+4,CR00040,44,327.99,Leadership in Projects,Project Management,Paid,Beginner,327.99,1.51,411,0.1070559610705596
+4,CR00001,35,472.28,Python Basics,Programming,Paid,Beginner,472.28,4.74,411,0.0851581508515815
+4,CR00015,35,285.05,Leadership Essentials,Business,Paid,Beginner,285.05,1.96,411,0.0851581508515815
+4,CR00049,35,415.51,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,3.11,411,0.0851581508515815
+4,CR00011,33,326.02,Entrepreneurship 101,Business,Paid,Intermediate,326.02,2.69,411,0.08029197080291971
+4,CR00034,31,394.26,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,1.35,411,0.07542579075425791
+4,CR00038,31,342.61,Risk Management,Project Management,Paid,Intermediate,342.61,4.84,411,0.07542579075425791
+4,CR00046,28,248.1,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,1.2,411,0.0681265206812652
+4,CR00041,25,53.86,Financial Accounting,Finance,Paid,Beginner,53.86,2.47,411,0.06082725060827251
+4,CR00047,23,89.59,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,2.68,411,0.05596107055961071
+4,CR00044,20,119.04,Personal Finance,Finance,Paid,Intermediate,119.04,2.75,411,0.04866180048661801
+4,CR00012,8,487.92,Business Strategy,Business,Paid,Advanced,487.92,3.64,411,0.019464720194647202
+4,CR00005,5,0.0,Full Stack Development,Programming,Free,Beginner,0.0,1.28,411,0.012165450121654502
+4,CR00026,5,0.0,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,4.73,411,0.012165450121654502
+4,CR00006,4,276.37,Graphic Design Basics,Design,Paid,Advanced,276.37,2.72,411,0.009732360097323601
+4,CR00039,4,346.71,Project Planning,Project Management,Paid,Advanced,346.71,1.23,411,0.009732360097323601
+4,CR00054,4,0.0,Backend Development with Node.js,Web Development,Free,Beginner,0.0,3.32,411,0.009732360097323601
+4,CR00009,3,0.0,Web Design Fundamentals,Design,Free,Beginner,0.0,4.51,411,0.0072992700729927005
+4,CR00021,3,0.0,Data Analysis with Python,Data Science,Free,Intermediate,0.0,3.6,411,0.0072992700729927005
+4,CR00024,3,117.68,Big Data Analytics,Data Science,Paid,Advanced,117.68,2.57,411,0.0072992700729927005
+4,CR00052,3,0.0,JavaScript Mastery,Web Development,Free,Beginner,0.0,2.2,411,0.0072992700729927005
+4,CR00059,3,0.0,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,4.66,411,0.0072992700729927005
+4,CR00004,2,0.0,Advanced Python,Programming,Free,Beginner,0.0,2.88,411,0.004866180048661801
+4,CR00023,2,0.0,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,3.02,411,0.004866180048661801
+4,CR00029,2,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,411,0.004866180048661801
+4,CR00037,2,0.0,Scrum Essentials,Project Management,Free,Intermediate,0.0,3.45,411,0.004866180048661801
+4,CR00058,2,0.0,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,4.44,411,0.004866180048661801
+4,CR00060,2,0.0,Content Creation,Digital Marketing,Free,Beginner,0.0,2.14,411,0.004866180048661801
+4,CR00002,1,0.0,Java Programming,Programming,Free,Intermediate,0.0,2.43,411,0.0024330900243309003
+4,CR00008,1,0.0,Photoshop Mastery,Design,Free,Advanced,0.0,1.52,411,0.0024330900243309003
+4,CR00016,1,0.0,Digital Marketing,Marketing,Free,Intermediate,0.0,4.72,411,0.0024330900243309003
+4,CR00017,1,0.0,SEO Mastery,Marketing,Free,Advanced,0.0,4.79,411,0.0024330900243309003
+4,CR00022,1,0.0,Data Visualization,Data Science,Free,Beginner,0.0,3.65,411,0.0024330900243309003
+4,CR00027,1,0.0,Neural Networks,Machine Learning,Free,Advanced,0.0,1.81,411,0.0024330900243309003
+4,CR00031,1,0.0,Network Security,Cybersecurity,Free,Intermediate,0.0,1.91,411,0.0024330900243309003
+4,CR00033,1,0.0,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,3.93,411,0.0024330900243309003
+4,CR00035,1,0.0,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,4.94,411,0.0024330900243309003
+4,CR00036,1,0.0,Agile Project Management,Project Management,Free,Beginner,0.0,4.68,411,0.0024330900243309003
+4,CR00042,1,0.0,Investment Strategies,Finance,Free,Intermediate,0.0,4.1,411,0.0024330900243309003
+4,CR00043,1,0.0,Corporate Finance,Finance,Free,Beginner,0.0,4.14,411,0.0024330900243309003
+4,CR00051,1,37.89,HTML & CSS,Web Development,Paid,Advanced,37.89,1.3,411,0.0024330900243309003
+4,CR00053,1,0.0,React for Beginners,Web Development,Free,Advanced,0.0,2.67,411,0.0024330900243309003
+4,CR00055,1,57.32,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,4.74,411,0.0024330900243309003
+5,CR00042,45,0.0,Investment Strategies,Finance,Free,Intermediate,0.0,4.1,425,0.10588235294117647
+5,CR00023,43,0.0,Machine Learning Fundamentals,Data Science,Free,Intermediate,0.0,3.02,425,0.1011764705882353
+5,CR00031,42,0.0,Network Security,Cybersecurity,Free,Intermediate,0.0,1.91,425,0.0988235294117647
+5,CR00026,37,0.0,Intro to Machine Learning,Machine Learning,Free,Intermediate,0.0,4.73,425,0.08705882352941176
+5,CR00037,35,0.0,Scrum Essentials,Project Management,Free,Intermediate,0.0,3.45,425,0.08235294117647059
+5,CR00016,34,0.0,Digital Marketing,Marketing,Free,Intermediate,0.0,4.72,425,0.08
+5,CR00033,34,0.0,Cybersecurity Fundamentals,Cybersecurity,Free,Intermediate,0.0,3.93,425,0.08
+5,CR00030,33,0.0,Reinforcement Learning,Machine Learning,Free,Intermediate,0.0,1.73,425,0.07764705882352942
+5,CR00021,31,0.0,Data Analysis with Python,Data Science,Free,Intermediate,0.0,3.6,425,0.07294117647058823
+5,CR00059,31,0.0,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,4.66,425,0.07294117647058823
+5,CR00020,30,0.0,Email Marketing,Marketing,Free,Intermediate,0.0,4.11,425,0.07058823529411765
+5,CR00002,22,0.0,Java Programming,Programming,Free,Intermediate,0.0,2.43,425,0.05176470588235294
+5,CR00047,9,89.59,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,2.68,425,0.021176470588235293
+5,CR00036,5,0.0,Agile Project Management,Project Management,Free,Beginner,0.0,4.68,425,0.011764705882352941
+5,CR00003,4,0.0,C++ for Beginners,Programming,Free,Beginner,0.0,3.85,425,0.009411764705882352
+5,CR00005,4,0.0,Full Stack Development,Programming,Free,Beginner,0.0,1.28,425,0.009411764705882352
+5,CR00009,4,0.0,Web Design Fundamentals,Design,Free,Beginner,0.0,4.51,425,0.009411764705882352
+5,CR00010,4,0.0,3D Modeling,Design,Free,Advanced,0.0,4.45,425,0.009411764705882352
+5,CR00013,4,0.0,Finance for Startups,Business,Free,Advanced,0.0,2.0,425,0.009411764705882352
+5,CR00017,4,0.0,SEO Mastery,Marketing,Free,Advanced,0.0,4.79,425,0.009411764705882352
+5,CR00027,4,0.0,Neural Networks,Machine Learning,Free,Advanced,0.0,1.81,425,0.009411764705882352
+5,CR00054,4,0.0,Backend Development with Node.js,Web Development,Free,Beginner,0.0,3.32,425,0.009411764705882352
+5,CR00058,4,0.0,Social Media Strategy,Digital Marketing,Free,Beginner,0.0,4.44,425,0.009411764705882352
+5,CR00014,3,0.0,Sales Mastery,Business,Free,Advanced,0.0,3.15,425,0.007058823529411765
+5,CR00019,3,0.0,Content Marketing,Marketing,Free,Advanced,0.0,2.98,425,0.007058823529411765
+5,CR00022,3,0.0,Data Visualization,Data Science,Free,Beginner,0.0,3.65,425,0.007058823529411765
+5,CR00041,3,53.85999999999999,Financial Accounting,Finance,Paid,Beginner,53.86,2.47,425,0.007058823529411765
+5,CR00044,3,119.04,Personal Finance,Finance,Paid,Intermediate,119.04,2.75,425,0.007058823529411765
+5,CR00048,3,0.0,AI Ethics,Artificial Intelligence,Free,Beginner,0.0,3.64,425,0.007058823529411765
+5,CR00057,3,177.34,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,3.89,425,0.007058823529411765
+5,CR00060,3,0.0,Content Creation,Digital Marketing,Free,Beginner,0.0,2.14,425,0.007058823529411765
+5,CR00007,2,0.0,UI/UX Design,Design,Free,Advanced,0.0,2.61,425,0.004705882352941176
+5,CR00028,2,0.78,Deep Learning,Machine Learning,Paid,Advanced,0.78,3.89,425,0.004705882352941176
+5,CR00035,2,0.0,Cyber Threat Intelligence,Cybersecurity,Free,Beginner,0.0,4.94,425,0.004705882352941176
+5,CR00043,2,0.0,Corporate Finance,Finance,Free,Beginner,0.0,4.14,425,0.004705882352941176
+5,CR00051,2,37.89,HTML & CSS,Web Development,Paid,Advanced,37.89,1.3,425,0.004705882352941176
+5,CR00055,2,57.32,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,4.74,425,0.004705882352941176
+5,CR00018,1,0.0,Social Media Marketing,Marketing,Free,Advanced,0.0,2.01,425,0.002352941176470588
+5,CR00025,1,299.57,Statistical Analysis,Data Science,Paid,Beginner,299.57,3.74,425,0.002352941176470588
+5,CR00029,1,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,425,0.002352941176470588
+5,CR00032,1,0.0,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,2.38,425,0.002352941176470588
+5,CR00038,1,342.61,Risk Management,Project Management,Paid,Intermediate,342.61,4.84,425,0.002352941176470588
+5,CR00046,1,248.1,AI for Beginners,Artificial Intelligence,Paid,Beginner,248.1,1.2,425,0.002352941176470588
+5,CR00052,1,0.0,JavaScript Mastery,Web Development,Free,Beginner,0.0,2.2,425,0.002352941176470588
+5,CR00056,1,212.39,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,3.15,425,0.002352941176470588
+6,CR00039,36,346.71,Project Planning,Project Management,Paid,Advanced,346.71,1.23,275,0.13090909090909092
+6,CR00012,35,487.92,Business Strategy,Business,Paid,Advanced,487.92,3.64,275,0.12727272727272726
+6,CR00024,35,117.68,Big Data Analytics,Data Science,Paid,Advanced,117.68,2.57,275,0.12727272727272726
+6,CR00028,35,0.78,Deep Learning,Machine Learning,Paid,Advanced,0.78,3.89,275,0.12727272727272726
+6,CR00051,35,37.89,HTML & CSS,Web Development,Paid,Advanced,37.89,1.3,275,0.12727272727272726
+6,CR00006,32,276.37,Graphic Design Basics,Design,Paid,Advanced,276.37,2.72,275,0.11636363636363636
+6,CR00055,30,57.32,Full-Stack Web Development,Web Development,Paid,Advanced,57.32,4.74,275,0.10909090909090909
+6,CR00056,28,212.39000000000001,Google Ads Mastery,Digital Marketing,Paid,Advanced,212.39,3.15,275,0.10181818181818182
+6,CR00057,26,177.34,SEO for E-commerce,Digital Marketing,Paid,Advanced,177.34,3.89,275,0.09454545454545454
+6,CR00011,5,326.02,Entrepreneurship 101,Business,Paid,Intermediate,326.02,2.69,275,0.01818181818181818
+6,CR00049,4,415.51,Deep Learning,Artificial Intelligence,Paid,Intermediate,415.51,3.11,275,0.014545454545454545
+6,CR00032,3,0.0,Ethical Hacking,Cybersecurity,Free,Advanced,0.0,2.38,275,0.01090909090909091
+6,CR00038,3,342.60999999999996,Risk Management,Project Management,Paid,Intermediate,342.61,4.84,275,0.01090909090909091
+6,CR00047,3,89.58999999999999,Natural Language Processing,Artificial Intelligence,Paid,Intermediate,89.59,2.68,275,0.01090909090909091
+6,CR00007,2,0.0,UI/UX Design,Design,Free,Advanced,0.0,2.61,275,0.007272727272727273
+6,CR00008,2,0.0,Photoshop Mastery,Design,Free,Advanced,0.0,1.52,275,0.007272727272727273
+6,CR00019,2,0.0,Content Marketing,Marketing,Free,Advanced,0.0,2.98,275,0.007272727272727273
+6,CR00034,2,394.26,Data Encryption,Cybersecurity,Paid,Intermediate,394.26,1.35,275,0.007272727272727273
+6,CR00044,2,119.04,Personal Finance,Finance,Paid,Intermediate,119.04,2.75,275,0.007272727272727273
+6,CR00014,1,0.0,Sales Mastery,Business,Free,Advanced,0.0,3.15,275,0.0036363636363636364
+6,CR00017,1,0.0,SEO Mastery,Marketing,Free,Advanced,0.0,4.79,275,0.0036363636363636364
+6,CR00021,1,0.0,Data Analysis with Python,Data Science,Free,Intermediate,0.0,3.6,275,0.0036363636363636364
+6,CR00027,1,0.0,Neural Networks,Machine Learning,Free,Advanced,0.0,1.81,275,0.0036363636363636364
+6,CR00029,1,0.0,Natural Language Processing,Machine Learning,Free,Beginner,0.0,1.13,275,0.0036363636363636364
+6,CR00031,1,0.0,Network Security,Cybersecurity,Free,Intermediate,0.0,1.91,275,0.0036363636363636364
+6,CR00045,1,0.0,Financial Modeling,Finance,Free,Advanced,0.0,1.59,275,0.0036363636363636364
+6,CR00059,1,0.0,Affiliate Marketing,Digital Marketing,Free,Intermediate,0.0,4.66,275,0.0036363636363636364

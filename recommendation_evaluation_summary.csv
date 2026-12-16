@@ -1,0 +1,15 @@
+Metric,Value
+Total Learners,3000.0
+Total Recommendations,15000.0
+Recommendations Per Learner,5.0
+Catalog Coverage (%),100.0
+Already Enrolled Recommendations,0.0
+Missing Recommendation Values,0.0
+Evaluated Learners,850.0
+Hybrid Precision@5 (%),5.25
+Mean Recall@5 (%),12.04
+Hybrid Total Hits,223.0
+Baseline Precision@5 (%),5.25
+Baseline Total Hits,223.0
+Learners with at Least One Hit,203.0
+Never Recommended Courses,0.0
